@@ -15,7 +15,10 @@ const envSchema = z.object({
   REVALIDATE_SECRET: z.string().min(32),
   SESSION_COOKIE_NAME: z.string().min(1).default("tb_session"),
   NEXT_PUBLIC_MEDIA_HOST: optional,
-  NEXT_PUBLIC_GA_ID: optional,
+  /** Google Analytics 4 measurement ID, e.g. G-ABC123XYZ. Unset = no analytics. */
+  NEXT_PUBLIC_GA_ID: optional.refine((v) => v === undefined || /^G-[A-Z0-9]+$/.test(v), {
+    message: "must look like G-ABC123XYZ",
+  }),
   NEXT_PUBLIC_TURNSTILE_SITE_KEY: optional,
 });
 

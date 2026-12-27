@@ -9,6 +9,7 @@ import { Button, ButtonLink } from "@/components/ui/Button";
 import { ChipGroup } from "@/components/ui/form/ChipGroup";
 import { TextAreaField } from "@/components/ui/form/TextAreaField";
 import { TextField } from "@/components/ui/form/TextField";
+import { trackEvent } from "@/lib/analytics";
 import { cn } from "@/lib/cn";
 import { type InquiryDraft, isDraftEmpty, useInquiryStore } from "@/stores/inquiry-store";
 
@@ -60,6 +61,10 @@ export function InquiryForm({
       helpers.setStatus(undefined);
       const result = await submitInquiry(values, { requireMessage });
       if (result.ok) {
+        trackEvent("generate_lead", {
+          form_location: sourcePage,
+          services: values.services.join(","),
+        });
         clearDraft();
         helpers.setStatus({ kind: "success" } satisfies Status);
         return;
