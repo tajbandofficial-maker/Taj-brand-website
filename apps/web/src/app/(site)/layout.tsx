@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 
+import { Analytics } from "@/components/site/Analytics";
 import { FloatingContact } from "@/components/site/FloatingContact";
 import { FloatingEnquiry } from "@/components/site/FloatingEnquiry";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { StickyMobileBar } from "@/components/site/StickyMobileBar";
 import { getServices, getSiteSettings } from "@/lib/api/public";
+import { env } from "@/lib/env";
 import { siteKeywords } from "@/lib/page-metadata";
 import { buildTelUrl, buildWhatsAppUrl } from "@/lib/whatsapp";
 
@@ -66,6 +68,8 @@ export default async function SiteLayout({ children }: LayoutProps<"/">) {
         whatsapp={settings.whatsapp}
         defaultMessage={settings.whatsappDefaultMessage}
       />
+      {/* Public pages only, so admin visits aren't counted. */}
+      {env.NEXT_PUBLIC_GA_ID && <Analytics gaId={env.NEXT_PUBLIC_GA_ID} />}
     </>
   );
 }

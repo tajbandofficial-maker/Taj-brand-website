@@ -1313,7 +1313,11 @@ const comparison: [string, string[]][] = [
 /** The brochure's "Additional items" (name, description, linked service page or null). */
 const addOns: [string, string, string | null][] = [
   ["Bar on Wheels", "An illuminated bar that rolls with the baraat.", "bar-on-wheels"],
-  ["Sheesha on Wheels", "A sheesha lounge on wheels for the baraatis.", null],
+  [
+    "Customized Bride & Groom Banner",
+    "A personalised banner with the couple's names to lead the baraat.",
+    "bride-groom-banner",
+  ],
   [
     "Carnival Artists",
     "Costumed carnival performers for a show-stopping procession.",
@@ -1342,6 +1346,7 @@ const legacyAddOnNames = [
   "More umbrella lights",
   "Extra dhol players",
   "CO2 jets & perfume fog",
+  "Sheesha on Wheels",
 ];
 
 /** Google reviews shown on the client's site (all 5★), quoted verbatim. */
