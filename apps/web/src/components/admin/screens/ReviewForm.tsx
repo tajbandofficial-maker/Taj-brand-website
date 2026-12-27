@@ -21,6 +21,10 @@ export const reviewSourceLabels: Record<AdminReviewSource, string> = {
   HIGH_PROFILE: "High-profile wedding",
 };
 
+/** Today's date in India, as yyyy-mm-dd for a date input. */
+const today = () =>
+  new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date());
+
 type Values = {
   author: string;
   rating: string;
@@ -29,6 +33,7 @@ type Values = {
   source: AdminReviewSource;
   imageId: string | null;
   eventDate: string;
+  postedAt: string;
   featured: boolean;
   published: boolean;
 };
@@ -41,6 +46,8 @@ const toValues = (r?: AdminReview): Values => ({
   source: r?.source ?? "GOOGLE",
   imageId: r?.imageId ?? null,
   eventDate: r?.eventDate?.slice(0, 10) ?? "",
+  // New reviews default to today; older ones without a date show none on the site.
+  postedAt: r ? (r.postedAt?.slice(0, 10) ?? "") : today(),
   featured: r?.featured ?? false,
   published: r?.published ?? true,
 });
@@ -54,7 +61,7 @@ function validate(v: Values): FormikErrors<Values> {
 }
 
 const toPayload = (v: Values) => ({
-  ...blankToNull(v, ["meta", "eventDate"]),
+  ...blankToNull(v, ["meta", "eventDate", "postedAt"]),
   author: v.author.trim(),
   text: v.text.trim() || "—",
   rating: Number(v.rating),
@@ -71,6 +78,7 @@ export function ReviewForm({ id }: { id?: string }) {
     noun: "Review",
   });
   const highProfile = formik.values.source === "HIGH_PROFILE";
+  const fromGoogle = Boolean(query.data?.googleId);
 
   return (
     <>
@@ -88,7 +96,14 @@ export function ReviewForm({ id }: { id?: string }) {
         onDelete={isNew ? undefined : () => void onDelete(query.data?.author ?? "")}
         deleting={deleting}
       >
-        <Panel title="Review" description="Only publish real reviews you have permission to use.">
+        <Panel
+          title="Review"
+          description={
+            fromGoogle
+              ? "Imported from Google. Each Google check refreshes the name, stars and text from Google, so edit those on Google, not here."
+              : "Only publish real reviews you have permission to use."
+          }
+        >
           <SwitchField name="published" label="Show on website" />
           <SwitchField name="featured" label="Show on home page" help="Pick your best 3." />
           <div className="grid gap-5 md:grid-cols-2">
@@ -125,7 +140,15 @@ export function ReviewForm({ id }: { id?: string }) {
             />
           </div>
           <TextAreaField name="text" label="Review text" required={!highProfile} maxLength={2000} />
-          <TextField name="eventDate" label="Wedding date (optional)" type="date" />
+          <div className="grid gap-5 md:grid-cols-2">
+            <TextField
+              name="postedAt"
+              label="Posted on"
+              type="date"
+              help="Shown on the review, e.g. “March 2026”. Empty = no date."
+            />
+            <TextField name="eventDate" label="Wedding date (optional)" type="date" />
+          </div>
           {highProfile && (
             <MediaField
               name="imageId"

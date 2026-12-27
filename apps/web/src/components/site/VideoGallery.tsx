@@ -10,10 +10,13 @@ import { VideoCard } from "./VideoCard";
 export function VideoGallery({
   videos,
   className,
+  title = "Taj Band · Videos",
 }: {
   videos: GalleryVideo[];
   /** Grid/layout classes for the card list. */
   className?: string;
+  /** Eyebrow in the lightbox's top bar. */
+  title?: string;
 }) {
   const [index, setIndex] = useState<number | null>(null);
   const items = useMemo<MediaItem[]>(
@@ -24,6 +27,7 @@ export function VideoGallery({
         title: v.title,
         youtubeId: v.youtubeId,
         poster: v.poster,
+        vertical: v.format === "SHORT",
       })),
     [videos],
   );
@@ -40,7 +44,7 @@ export function VideoGallery({
         index={index}
         onIndexChange={setIndex}
         onClose={() => setIndex(null)}
-        title="Taj Band · Videos"
+        title={title}
       />
     </>
   );

@@ -2,6 +2,7 @@
 
 import type { AdminGalleryCategory, AdminGalleryItem, AdminService } from "@taj/types";
 import type { FormikErrors } from "formik";
+import { useEffect } from "react";
 
 import { blankToNull } from "@/lib/admin/form";
 import { useList } from "@/lib/admin/queries";
@@ -14,13 +15,14 @@ import { SwitchField } from "../fields/SwitchField";
 import { TextField } from "../fields/TextField";
 import { PageHeader } from "../PageHeader";
 import { Panel } from "../Panel";
-import { categoryLabels, parseYouTubeId } from "./gallery-meta";
+import { categoryLabels, isShortsUrl, parseYouTubeId } from "./gallery-meta";
 
 type Values = {
   type: "IMAGE" | "VIDEO";
   category: AdminGalleryCategory;
   mediaId: string | null;
   youtube: string;
+  videoFormat: "FULL" | "SHORT";
   caption: string;
   serviceId: string;
   published: boolean;
@@ -30,7 +32,12 @@ const toValues = (g?: AdminGalleryItem): Values => ({
   type: g?.type ?? "IMAGE",
   category: g?.category ?? "BARAAT",
   mediaId: g?.mediaId ?? null,
-  youtube: g?.youtubeId ? `https://www.youtube.com/watch?v=${g.youtubeId}` : "",
+  youtube: g?.youtubeId
+    ? g.videoFormat === "SHORT"
+      ? `https://www.youtube.com/shorts/${g.youtubeId}`
+      : `https://www.youtube.com/watch?v=${g.youtubeId}`
+    : "",
+  videoFormat: g?.videoFormat ?? "FULL",
   caption: g?.caption ?? "",
   serviceId: g?.serviceId ?? "",
   published: g?.published ?? true,
@@ -50,6 +57,7 @@ const toPayload = (v: Values) => {
     ...rest,
     category: v.type === "VIDEO" ? "VIDEO" : v.category,
     youtubeId: v.type === "VIDEO" ? parseYouTubeId(youtube) : null,
+    videoFormat: v.type === "VIDEO" ? v.videoFormat : "FULL",
   };
 };
 
@@ -65,6 +73,12 @@ export function GalleryForm({ id }: { id?: string }) {
     noun: "Gallery item",
   });
   const isVideo = formik.values.type === "VIDEO";
+  const { youtube } = formik.values;
+  const { setFieldValue } = formik;
+  // A pasted youtube.com/shorts/… link is always a Short.
+  useEffect(() => {
+    if (isShortsUrl(youtube)) void setFieldValue("videoFormat", "SHORT");
+  }, [youtube, setFieldValue]);
 
   return (
     <>
@@ -109,13 +123,24 @@ export function GalleryForm({ id }: { id?: string }) {
             )}
           </div>
           {isVideo && (
-            <TextField
-              name="youtube"
-              label="YouTube link"
-              required
-              placeholder="https://www.youtube.com/watch?v=…"
-              help="Videos only load when a visitor taps them."
-            />
+            <div className="grid gap-5 md:grid-cols-2">
+              <TextField
+                name="youtube"
+                label="YouTube link"
+                required
+                placeholder="https://www.youtube.com/watch?v=…"
+                help="Videos only load when a visitor taps them."
+              />
+              <SelectField
+                name="videoFormat"
+                label="Format"
+                help="Where it appears on the Videos page. Shorts play upright."
+                options={[
+                  { value: "FULL", label: "Full video" },
+                  { value: "SHORT", label: "Short (vertical)" },
+                ]}
+              />
+            </div>
           )}
           <MediaField
             name="mediaId"

@@ -63,6 +63,14 @@ export class PublicController {
     return this.pub.page(key);
   }
 
+  @Get("posts") posts() {
+    return this.pub.posts();
+  }
+
+  @Get("posts/:slug") post(@Param("slug") slug: string) {
+    return this.pub.post(slug);
+  }
+
   @Get("faqs") faqs() {
     return this.pub.globalFaqs();
   }

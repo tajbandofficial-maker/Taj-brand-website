@@ -44,6 +44,8 @@ export const packageSchema = z.object({
   priceNote: z.string().nullable(),
   inclusions: z.array(z.string()),
   highlighted: z.boolean(),
+  /** Listed in the home page "Packages" section. */
+  showOnHome: z.boolean(),
 });
 export type Package = z.infer<typeof packageSchema>;
 
@@ -83,9 +85,15 @@ export const galleryImageSchema = z.object({
 });
 export type GalleryImage = z.infer<typeof galleryImageSchema>;
 
+/** FULL = regular landscape video; SHORT = vertical YouTube Short. */
+export const videoFormats = ["FULL", "SHORT"] as const;
+export const videoFormatSchema = z.enum(videoFormats);
+export type VideoFormat = z.infer<typeof videoFormatSchema>;
+
 export const galleryVideoSchema = z.object({
   id: z.string(),
   title: z.string(),
+  format: videoFormatSchema,
   /** null until the client adds the YouTube link — the card then renders as a still. */
   youtubeId: z.string().nullable(),
   poster: imageAssetSchema,
@@ -104,5 +112,30 @@ export const reviewSchema = z.object({
   meta: z.string().nullable(),
   source: reviewSourceSchema,
   image: imageAssetSchema.nullable(),
+  /** When it was written (ISO); null when unknown. */
+  date: z.string().nullable(),
+  /** Reviewer's Google profile, for reviews imported from Google. */
+  authorUrl: z.string().nullable(),
 });
 export type Review = z.infer<typeof reviewSchema>;
+
+/** A blog post in the /blog list. */
+export const blogPostCardSchema = z.object({
+  slug: z.string(),
+  title: z.string(),
+  excerpt: z.string(),
+  image: imageAssetSchema.nullable(),
+  author: z.string().nullable(),
+  /** ISO date shown on the post. */
+  publishedAt: z.string(),
+});
+export type BlogPostCard = z.infer<typeof blogPostCardSchema>;
+
+/** One blog post page. `body` is Markdown-style text (see BlogPost in the API schema). */
+export const blogPostSchema = blogPostCardSchema.extend({
+  body: z.string(),
+  seoTitle: z.string().nullable(),
+  seoDescription: z.string().nullable(),
+  updatedAt: z.string(),
+});
+export type BlogPost = z.infer<typeof blogPostSchema>;

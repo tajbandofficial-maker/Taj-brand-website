@@ -21,7 +21,7 @@
     "start:web": "node apps/web/.next/standalone/apps/web/server.js"
   },
   "devDependencies": {
-    "prettier": "^3.6.2",
-    "turbo": "^2.11.7"
+    "prettier": "^3.10.3",
+    "turbo": "^2.11.14"
   }
 }

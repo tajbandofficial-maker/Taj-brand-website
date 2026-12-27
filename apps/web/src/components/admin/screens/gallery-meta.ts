@@ -11,3 +11,6 @@ export const categoryLabels: Record<AdminGalleryCategory, string> = {
 };
 
 export { parseYouTubeId } from "@taj/types";
+
+/** True for youtube.com/shorts/… links, which are always vertical Shorts. */
+export const isShortsUrl = (input: string): boolean => /youtube\.com\/shorts\//i.test(input);

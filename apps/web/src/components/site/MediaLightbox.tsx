@@ -24,6 +24,8 @@ export type MediaItem =
       youtubeId: string | null;
       poster: ImageAsset;
       label?: string;
+      /** Vertical YouTube Short: plays in a 9:16 frame. */
+      vertical?: boolean;
     };
 
 type Props = {
@@ -168,7 +170,9 @@ export function MediaLightbox({ items, index, onIndexChange, onClose, title = "T
 
   const ratio =
     current?.kind === "video"
-      ? 16 / 9
+      ? current.vertical
+        ? 9 / 16
+        : 16 / 9
       : current
         ? (ratios[current.id] ??
           (current.image.width && current.image.height

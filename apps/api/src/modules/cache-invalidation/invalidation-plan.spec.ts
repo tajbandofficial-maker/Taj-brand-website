@@ -50,6 +50,12 @@ describe("planInvalidation", () => {
     expect(planInvalidation({ entity: "page", key: "about" }, all).purge).toEqual(["/about", "/"]);
   });
 
+  it("a blog post refreshes the blog list and the old + new post address", () => {
+    const plan = planInvalidation({ entity: "post", slugs: ["old-name", "new-name"] }, []);
+    expect(plan.tags).toEqual(["posts", "post:old-name", "post:new-name"]);
+    expect(plan.purge).toEqual(["/blog", "/blog/old-name", "/blog/new-name", "/sitemap.xml"]);
+  });
+
   it("settings revalidate everything and purge the whole zone", () => {
     expect(planInvalidation({ entity: "settings" }, all)).toEqual({
       tags: [ALL_PUBLIC_TAG],

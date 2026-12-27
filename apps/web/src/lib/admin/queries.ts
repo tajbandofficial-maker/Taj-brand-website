@@ -13,6 +13,7 @@ export type Resource =
   | "comparison"
   | "gallery"
   | "reviews"
+  | "posts"
   | "faqs"
   | "inquiries"
   | "media";

@@ -52,7 +52,7 @@ export default async function AboutPage() {
   // The page's featured video leads; gallery videos fill the rest of the row.
   const videos = [
     ...(page.video ? [page.video] : []),
-    ...galleryVideos.filter((v) => v.youtubeId !== page.video?.youtubeId),
+    ...galleryVideos.filter((v) => v.format === "FULL" && v.youtubeId !== page.video?.youtubeId),
   ].slice(0, 3);
   const whatsappHref = buildWhatsAppUrl(settings.whatsapp, settings.whatsappDefaultMessage);
   // Family history for search engines: founder, founding year, today's owners.
@@ -257,7 +257,7 @@ export default async function AboutPage() {
             size="sub"
             eyebrow={t.videosEyebrow}
             title={t.videosTitle}
-            action={{ label: "More in the gallery", href: "/gallery" }}
+            action={{ label: "All videos", href: "/videos" }}
             className="mb-6"
           />
           <VideoGallery

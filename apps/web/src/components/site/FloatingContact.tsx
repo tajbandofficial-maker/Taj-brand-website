@@ -53,7 +53,7 @@ function FloatingButton({
 }
 
 /**
- * Call + WhatsApp buttons fixed bottom-right on ≥ 860px. Phones get the same
+ * Call + WhatsApp buttons fixed bottom-right on ≥ 960px. Phones get the same
  * links in StickyMobileBar instead. The WhatsApp message follows the current page.
  */
 export function FloatingContact({ phone, whatsapp, defaultMessage }: Props) {

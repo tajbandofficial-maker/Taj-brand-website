@@ -5,7 +5,9 @@ export const primaryNav = [
   { label: "Services", href: "/services" },
   { label: "Packages", href: "/packages" },
   { label: "Gallery", href: "/gallery" },
+  { label: "Videos", href: "/videos" },
   { label: "Reviews", href: "/reviews" },
+  { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ] as const;
 
@@ -14,18 +16,25 @@ export const footerExplore = [
   { label: "About Taj Band", href: "/about" },
   { label: "Packages & Pricing", href: "/packages" },
   { label: "Gallery", href: "/gallery" },
+  { label: "Videos", href: "/videos" },
   { label: "Reviews", href: "/reviews" },
+  { label: "Blog", href: "/blog" },
   { label: "Contact / Booking", href: "/contact" },
 ] as const;
 
 /**
- * How many services the home/about grids and the footer show before "All services".
+ * How many services the home/about "Our services" grids and the footer show before
+ * "All services": the first ones in admin order (Admin → Services, drag to reorder).
  * Keep it a multiple of 4 so the 1/2/4-column grids end on a full row.
  */
-export const FEATURED_SERVICES = 8;
+export const FEATURED_SERVICES = 12;
 
 export function serviceHref(slug: string): string {
   return `/services/${slug}`;
+}
+
+export function postHref(slug: string): string {
+  return `/blog/${slug}`;
 }
 
 /** True when `pathname` is `href` or inside it (e.g. /services/dhol-players → Services). */
@@ -71,6 +80,7 @@ export const serviceMenuGroups = [
       "pagdi",
       "bar-on-wheels",
       "custom-baraat",
+      "bride-groom-banner",
     ],
   },
 ] as const;

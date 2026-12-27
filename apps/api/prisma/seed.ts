@@ -220,6 +220,140 @@ const photos = {
     2400,
   ],
   "floral-baggi-garlands": ["Baggi covered in flower garlands", 1600, 1067],
+  // Taj Band's own photos (image/Taj Band, Dec 2026).
+  "band-red-guards-name-signs": [
+    "Taj Band in red guard uniforms with red umbrellas and 'Guddu ki Baraat' name signs",
+    1200,
+    1600,
+  ],
+  "flower-baggi-garlands-day": [
+    "Flower baggi decorated with garlands, orchids and roses",
+    1600,
+    1200,
+  ],
+  "red-vintage-car-groom-family": [
+    "Groom and family beside a red vintage car decorated with flowers",
+    941,
+    1157,
+  ],
+  "taj-band-drummer-uniform": ["Taj Band musician in uniform with a TAJ drum", 1200, 1600],
+  "red-audi-convertible-flowers": [
+    "Red Audi convertible decorated with flowers for the groom",
+    1052,
+    780,
+  ],
+  "groom-baggi-cold-pyro-arch": [
+    "Groom on a flower baggi under a floral arch with cold pyros",
+    1023,
+    1371,
+  ],
+  "royal-standard-bearers-night": [
+    "Standard bearers in red with gold royal banners at a night wedding",
+    864,
+    1152,
+  ],
+  "groom-flower-baggi-name-sign": [
+    "Groom on a flower baggi with a 'Guddu ki Baraat' name sign",
+    1200,
+    1600,
+  ],
+  "escort-riders-white-horses": [
+    "Escort riders in red uniforms on decorated white horses",
+    1050,
+    1051,
+  ],
+  "anchors-male-female-stage": [
+    "Male and female anchors in a kurta and a saree hosting on stage with microphones",
+    1600,
+    1200,
+  ],
+  "decorated-camel-closeup": ["Camel dressed in bright woollen tassels and decorations", 640, 640],
+  "red-vintage-car-flower-garland": [
+    "Red vintage car with a garland of roses and carnations across the front",
+    752,
+    720,
+  ],
+  "bar-on-wheels-vintage-car": ["White vintage-style Bar on Wheels at a wedding venue", 1024, 768],
+  "trumpet-player-green": ["Taj Band trumpet player in a green uniform", 1600, 1200],
+  "decorated-white-ghodi": [
+    "White ghodi in an embroidered saddle cloth with a pink plume",
+    1280,
+    960,
+  ],
+  "royal-flower-baggi-chattars": [
+    "Royal flower baggi with decorated chattars at a night baraat",
+    1051,
+    997,
+  ],
+  "white-vintage-car-baraat-family": [
+    "Family celebrating in a white vintage car decorated with roses",
+    1023,
+    1057,
+  ],
+  "vintage-car-flower-chattars": [
+    "Red vintage car with flower chattars carried by the team in pink",
+    1080,
+    810,
+  ],
+  "white-jaguar-flowers": ["White Jaguar decorated with flowers for the groom", 780, 956],
+  "pagdi-red-yellow-stripes": ["Red and yellow striped wedding pagdi", 960, 1280],
+  "trumpet-player-royal-blue": ["Taj Band trumpet player in a royal blue uniform", 1600, 1200],
+  "flower-baggi-orchid-garlands": [
+    "Baggi covered in white garlands and orchids at night",
+    1080,
+    1331,
+  ],
+  "red-vintage-car-flowers-night": [
+    "Red vintage car decorated with pink and white flowers at night",
+    1200,
+    1599,
+  ],
+  "flag-bearers-red-uniforms": ["Two flag bearers in red with gold royal standards", 540, 900],
+  "bar-on-wheels-counter": ["Bar on Wheels counter stocked with drinks", 1024, 768],
+  "ghodi-handler-saddle-cloth": [
+    "Decorated ghodi in a red and gold saddle cloth with its handler",
+    1040,
+    588,
+  ],
+  "white-jaguar-flower-decor": [
+    "White Jaguar with red, white and yellow flower decoration",
+    750,
+    1000,
+  ],
+  "decorated-camel": ["Decorated camel in colourful tassels for a baraat", 457, 811],
+  "trumpet-player-maroon": ["Taj Band trumpet player in a maroon brocade uniform", 1600, 1200],
+  "flower-baggi-venue": ["Flower baggi decorated with garlands outside a wedding venue", 1059, 796],
+  "white-vintage-car-venue": [
+    "White vintage car decorated with flowers at a wedding venue",
+    1074,
+    1070,
+  ],
+  "pagdi-pink-mirror-work": ["Pink wedding pagdi with mirror work", 960, 1280],
+  "red-audi-convertible": ["Red Audi convertible for the groom's entry", 1280, 960],
+  "guards-black-gold-banners": ["Guards carrying black and gold banners at a wedding", 540, 405],
+  "flower-baggi-gurgaon-venue": ["Colourful flower baggi at a wedding venue in Gurgaon", 1080, 948],
+  "red-vintage-car-night-venue": [
+    "Red vintage car with flowers outside a wedding venue at night",
+    1280,
+    853,
+  ],
+  "bar-on-wheels-canopy": ["Bar on Wheels car with its gold canopy", 1024, 768],
+  "band-uniform-royal-blue": ["Taj Band uniform in royal blue with a gold turban", 1600, 1200],
+  "red-mercedes-coupe": ["Red Mercedes coupe for the groom's entry", 1600, 1200],
+  "baggi-procession-night": ["Decorated baggi lit up at a night baraat", 720, 540],
+  "golden-vintage-car": ["Golden vintage convertible ready for a baraat", 1200, 1599],
+  "decorated-camel-venue": ["Decorated camel outside a wedding venue", 457, 812],
+  "pagdi-pink-leheriya": ["Pink and yellow leheriya wedding pagdi", 960, 1280],
+  "band-uniform-maroon": ["Taj Band uniform in maroon and gold with a red turban", 1600, 1200],
+  "flower-baggi-night-lights": ["Flower baggi with lights at a night baraat", 720, 536],
+  "red-vintage-convertible": ["Red vintage convertible with a white spare wheel", 1024, 768],
+  "white-horse": ["White horse for the groom's procession", 896, 1591],
+  "band-uniform-green": ["Taj Band uniform in bottle green with a gold turban", 1600, 1200],
+  "white-vintage-tourer-petals": ["White vintage tourer with rose petals on the bonnet", 1024, 768],
+  "pagdi-red-bandhani": ["Red bandhani wedding pagdi", 960, 1280],
+  "band-uniform-red": ["Taj Band uniform in red with a gold turban", 1600, 1200],
+  "white-vintage-tourer": ["White vintage tourer with tan leather seats", 1024, 768],
+  "band-uniform-navy-cap": ["Taj Band uniform in navy with a gold band cap", 1600, 1200],
 } as const satisfies Record<string, readonly [string, number, number]>;
 type PhotoName = keyof typeof photos;
 
@@ -258,7 +392,10 @@ type SeedService = {
 
 const ASK = "Send your date and venue on WhatsApp and we'll confirm availability.";
 
-/** Services as listed on the Google Business Profile, plus shehnai from the site design. */
+/**
+ * Services as listed on the Google Business Profile, plus shehnai from the site design.
+ * The first 12 (FEATURED_SERVICES in the web app) fill the "Our services" grid.
+ */
 const services: SeedService[] = [
   {
     slug: "brass-band-baraat",
@@ -296,8 +433,260 @@ const services: SeedService[] = [
     ],
   },
   {
+    slug: "dj-on-wheels",
+    title: "DJ on Wheels",
+    h1: "DJ on wheels for your wedding in Delhi",
+    seoTitle: "DJ on Wheels for Wedding in Delhi",
+    seoDescription:
+      "Make your baraat unforgettable with Taj Band's DJ on wheels in Delhi NCR — a loader or 22 ft truck DJ with JBL sound, lights and a professional DJ.",
+    shortDescription: "Mobile DJ on a loader or 22 ft truck, played by a professional DJ.",
+    intro:
+      "A moving DJ stage that travels with your baraat — played by a professional DJ, with JBL sound, RCF line arrays and the groom's name in lights.",
+    body: "Duke's and Majestic use a DJ on a small loader. Royal's, Prestige, The Taj and Carnival step up to a 22 ft truck with a 4-side truss. Every DJ comes with LED and sharpy lights, a silent genset and the groom's name highlighted in lighting letters.",
+    inclusions: [
+      "Small loader or 22 ft truck",
+      "4-side truss on the truck DJ",
+      "Professional DJ player",
+      "JBL sound system with RCF line array",
+      "LED & sharpy lights, silent genset",
+      "Groom's name in lighting letters",
+    ],
+    hero: { photo: "groom-name-lighting-letters" },
+    faqs: [
+      [
+        "Which packages include DJ on wheels?",
+        "Duke's and Majestic (small loader), and Royal's, Prestige, The Taj and Carnival (22 ft truck with a 4-side truss).",
+      ],
+      [
+        "Who plays the music?",
+        "A professional DJ travels on the vehicle and plays your baraat set, alongside the brass band and dhol.",
+      ],
+      [
+        "Are CO2 jets and perfume fog available?",
+        "CO2 jets and perfume fog on the DJ are included in The Taj and Carnival, and can be added to other packages.",
+      ],
+    ],
+  },
+  {
+    slug: "baggi",
+    title: "Flower Baggi",
+    h1: "Baggi with original flowers for your wedding in Delhi",
+    seoTitle: "Baggi with Original Flowers for Wedding in Delhi",
+    seoDescription:
+      "Add traditional elegance to your wedding in Delhi NCR with a horse-drawn baggi decorated with real flowers from Taj Band — 2-horse or 4-horse.",
+    shortDescription: "Horse-drawn baggi decorated with real flowers.",
+    intro: "Add traditional elegance with a horse-drawn baggi decorated with fresh, real flowers.",
+    body: "Every package includes one vintage car or a 2-horse baggi decorated with real flowers. Carnival upgrades to a 4-horse baggi with an attached roof, escorted by two riders in presidential-guard costume.",
+    inclusions: [
+      "2-horse baggi in every package",
+      "Decorated with real flowers",
+      "4-horse roofed baggi (Carnival)",
+      "Riders in presidential-guard costume (Carnival)",
+      "Groom's grand entry",
+      "Photo-ready styling",
+    ],
+    hero: { photo: "couple-floral-baggi-confetti" },
+    faqs: [
+      ["Are the flowers real?", "Yes — our baggis are decorated with real, fresh flowers."],
+      [
+        "Which package has the 4-horse baggi?",
+        "Carnival, with an attached roof and two riders in presidential-guard costume on horseback.",
+      ],
+      [
+        "Can I choose a vintage car instead?",
+        "Yes — packages include a vintage car or a 2-horse baggi; pick the one you like.",
+      ],
+    ],
+  },
+  {
+    slug: "vintage-cars",
+    title: "Vintage Cars",
+    h1: "Vintage car rental for your baraat in Delhi",
+    seoTitle: "Vintage Cars Rental for Baraat in Delhi",
+    seoDescription:
+      "Choose a vintage car for your wedding baraat in Delhi NCR with Taj Band — classic cars decorated with real flowers for a timeless entry for the groom.",
+    shortDescription: "Classic vintage cars decorated with flowers for the groom.",
+    intro:
+      "Arrive in style in a classic vintage car decorated with flowers — a timeless entry for the groom.",
+    body: "Every package from King's to The Taj includes one vintage car or a 2-horse baggi decorated with real flowers, so you can choose the car for a classic entry.",
+    inclusions: [
+      "Classic vintage car",
+      "Decorated with real flowers",
+      "Included in King's to The Taj",
+      "Groom's grand entry",
+      "Drives with the baraat",
+      "Photo-ready styling",
+    ],
+    hero: { photo: "white-vintage-car" },
+    faqs: [
+      [
+        "Is a vintage car included in the packages?",
+        "Yes — King's to The Taj include one vintage car or a 2-horse baggi; choose the car.",
+      ],
+      ["Are the decorations real flowers?", "Yes, cars are decorated with real flowers."],
+      [
+        "Do you have modern luxury cars too?",
+        "Yes — see Luxury Cars for the groom, or ask us on WhatsApp.",
+      ],
+    ],
+  },
+  {
+    slug: "wedding-lighting",
+    title: "Fancy Lights",
+    h1: "Fancy lights for your wedding baraat in Delhi",
+    seoTitle: "Fancy Lights for Wedding in Delhi",
+    seoDescription:
+      "Light up your baraat in Delhi NCR with Taj Band's fancy lights — 8 to 30 double-floor umbrella lights, LED and sharpy lights and the groom's name in lights.",
+    shortDescription: "Double-floor umbrella lights, LED & sharpy lights and name letters.",
+    intro:
+      "Double-floor umbrella lights carried along the route, LED and sharpy lights on the DJ, and the groom's name — say, “Taj Ki Baraat” — in lighting letters.",
+    body: "Packages include 8 to 30 double-floor umbrella lights. From Duke's upwards you also get LED and sharpy lights on a silent genset, plus the groom's name in lighting letters.",
+    inclusions: [
+      "8 to 30 double-floor umbrella lights",
+      "LED & sharpy lights",
+      "Silent genset",
+      "Groom's name in lighting letters",
+      "Lights carried along the route",
+      "More umbrella lights on request",
+    ],
+    hero: { photo: "umbrella-lights-night" },
+    faqs: [
+      [
+        "How many umbrella lights are included?",
+        "King's, Duke's and Majestic have 8, Royal's 10, Knight's 12, Prestige 16, The Taj 20 and Carnival 30 double-floor umbrella lights.",
+      ],
+      ["Is the generator noisy?", "No — our lights run on a silent genset."],
+      [
+        "Can you write the groom's name in lights?",
+        "Yes. From Duke's upwards the groom's name (for example “Taj Ki Baraat”) is highlighted in lighting letters.",
+      ],
+    ],
+  },
+  {
+    slug: "baraat-anchors",
+    title: "Male & Female Anchors",
+    h1: "Male and female anchors for your baraat in Delhi",
+    seoTitle: "Male and Female Anchors for Baraat in Delhi",
+    seoDescription:
+      "Book male and female anchors for baraat celebrations in Delhi NCR with Taj Band — professional hosts who announce the groom and keep the energy high.",
+    shortDescription: "Professional anchors to host the baraat and keep the energy high.",
+    intro:
+      "Professional male and female anchors who host the baraat, keep the energy high and bring both families into the celebration.",
+    body: "Our anchors work alongside the band and DJ — announcing the groom's arrival, getting the families dancing and keeping the procession on time. Book a male anchor, a female anchor or a pair.",
+    inclusions: [
+      "Male, female or a pair of anchors",
+      "Hosting & announcements",
+      "Groom's entry announcement",
+      "Gets both families dancing",
+      "Keeps the baraat on schedule",
+      "Works with the band & DJ",
+    ],
+    hero: { photo: "anchors-male-female-stage" },
+    faqs: [
+      ["Can I book both a male and a female anchor?", "Yes — book one anchor or a pair."],
+      [
+        "Do the anchors work with the band and DJ?",
+        "Yes, they coordinate with the band and DJ so the music and announcements flow together.",
+      ],
+      ["How do I book an anchor?", ASK],
+    ],
+  },
+  {
+    slug: "luxury-cars",
+    title: "Luxury Cars",
+    h1: "Luxury car rental for the groom in Delhi",
+    seoTitle: "Luxury Cars Rental for Groom in Delhi",
+    seoDescription:
+      "Taj Band arranges luxury cars for groom arrivals and weddings in Delhi NCR — make an unforgettable entry, decorated to match your celebration.",
+    shortDescription: "Luxury cars for the groom's arrival.",
+    intro:
+      "Make the groom's arrival unforgettable in a luxury car, decorated for the occasion if you like.",
+    body: "Taj Band arranges luxury cars for groom arrivals and weddings in Delhi NCR. Tell us the look you want and your date, and we'll share the cars available.",
+    inclusions: [
+      "Luxury car for the groom",
+      "Decoration on request",
+      "Groom's arrival & venue entry",
+      "Matches your theme",
+      "Delhi-NCR weddings",
+      "Book with any package",
+    ],
+    hero: { photo: "red-audi-convertible-flowers" },
+    faqs: [
+      [
+        "Which cars are available?",
+        "Availability changes by date — send your date on WhatsApp and we'll share the options.",
+      ],
+      ["Can the car be decorated?", "Yes — tell us your theme and we'll decorate it to match."],
+      ["Can I book a luxury car with a package?", `Yes. ${ASK}`],
+    ],
+  },
+  {
+    slug: "custom-baraat",
+    title: "Customized Baraat",
+    h1: "Customized baraat arrangements in Delhi",
+    seoTitle: "Customized Baraat Arrangements in Delhi",
+    seoDescription:
+      "Taj Band creates customized baraat arrangements in Delhi NCR — choose the band, dhol, DJ on wheels, lights, the groom's ride and effects.",
+    shortDescription: "Mix band, dhol, DJ, lights, rides and effects your way.",
+    intro:
+      "Your baraat, your way — Taj Band creates customized baraat arrangements to match your preferences.",
+    body: "Start from any package or build from scratch: choose the brass band size, dhol styles, DJ on wheels, umbrella lights, the groom's ride and special effects. We plan it all as one procession with one team.",
+    inclusions: [
+      "Choose your band size",
+      "Dhol, Nashik dhol & tasha",
+      "DJ on wheels & lights",
+      "Ghodi, baggi or cars",
+      "Carnival artists, SFX & confetti",
+      "One team, one plan",
+    ],
+    hero: { photo: "baraat-procession-confetti" },
+    faqs: [
+      ["Can I change a package?", "Yes — every package can be customised."],
+      [
+        "How do I start?",
+        "Send your date, venue and wishlist on WhatsApp and we'll suggest the right setup.",
+      ],
+      [
+        "Can you plan everything for the baraat?",
+        "Yes — band, dhol, DJ, lights, rides and effects come from one team.",
+      ],
+    ],
+  },
+  {
+    slug: "sfx-effects",
+    title: "SFX Effects",
+    h1: "SFX for your wedding in Delhi",
+    seoTitle: "SFX for Wedding in Delhi",
+    seoDescription:
+      "Make your baraat spectacular with special effects by Taj Band in Delhi NCR — cold pyros, CO2 jets, confetti, perfume fog and rose-petal shots.",
+    shortDescription: "Cold pyros, CO2 jets, confetti and perfume fog for the big moments.",
+    intro:
+      "Make the big moments land — cold pyros, CO2 jets, confetti and perfume fog timed to the groom's entry and the baraat's arrival.",
+    body: "Our special-effects crew adds cold pyros, CO2 jets, confetti shots, perfume fog and rose-petal showers at the moments that matter, running together with the DJ on wheels and lights for a show-stopping procession.",
+    inclusions: [
+      "Hand pyros & cold pyros",
+      "CO2 jets on the DJ",
+      "Confetti shots",
+      "Perfume fog",
+      "Rose-petal shots",
+      "Timed to your big moments",
+    ],
+    hero: { photo: "sfx-pyro-name-board" },
+    faqs: [
+      [
+        "Which packages include effects?",
+        "Knight's to Prestige include a CO2 & confetti gun; The Taj adds CO2 jets and perfume fog on the DJ; Carnival adds CO2 and confetti for the complete baraat plus rose-petal shots.",
+      ],
+      ["Can I add effects to any package?", `Yes. ${ASK}`],
+      [
+        "Does my venue allow pyros?",
+        "Rules differ by venue — tell us where the baraat is and we'll plan effects that fit.",
+      ],
+    ],
+  },
+  {
     slug: "dhol-players",
-    title: "Dhol Players",
+    title: "Professional Dhol Players",
     h1: "Professional dhol players for your wedding in Delhi",
     seoTitle: "Professional Dhol Players for Wedding in Delhi",
     seoDescription:
@@ -328,6 +717,67 @@ const services: SeedService[] = [
         "Can I add more dhol players?",
         `Yes, extra dhol players can be added to any package. ${ASK}`,
       ],
+    ],
+  },
+  {
+    slug: "bar-on-wheels",
+    title: "Bar on Wheels",
+    h1: "Bar on wheels for your wedding in Delhi",
+    seoTitle: "Bar on Wheels for Wedding in Delhi",
+    seoDescription:
+      "Explore bar on wheels for suitable wedding events in Delhi NCR with Taj Band — an illuminated bar that rolls with the baraat, band and DJ.",
+    shortDescription: "An illuminated bar on wheels that moves with the baraat.",
+    intro:
+      "A lit-up bar on wheels that rolls with the procession — a fun stop for the baraatis on the way to the venue.",
+    body: "Explore bar on wheels arrangements for suitable wedding events in Delhi NCR. The bar is decorated with lights and moves with the band and DJ; drinks and serving follow your arrangements and the venue's rules.",
+    inclusions: [
+      "Illuminated bar on wheels",
+      "Moves with the procession",
+      "Decorated with lights",
+      "Fits with the band & DJ",
+      "Sheesha on wheels also available",
+      "Add to any package",
+    ],
+    hero: { photo: "bar-on-wheels" },
+    faqs: [
+      [
+        "Who arranges the drinks?",
+        "Drinks and serving follow your arrangements and the venue's rules — tell us your plan and we'll set up the bar on wheels to match.",
+      ],
+      [
+        "Can it join any baraat?",
+        "Where the venue and route allow it — share yours and we'll confirm.",
+      ],
+      ["How do I book it?", ASK],
+    ],
+  },
+  {
+    slug: "bride-groom-banner",
+    title: "Customized Bride & Groom Banner",
+    h1: "Customized bride & groom banner for your baraat in Delhi",
+    seoTitle: "Customized Bride & Groom Banner for Baraat in Delhi",
+    seoDescription:
+      "Customized bride and groom banners for the baraat in Delhi NCR with Taj Band — the couple's names and your message, leading the procession with the band.",
+    shortDescription: "A personalised banner with the couple's names to lead the baraat.",
+    intro:
+      "A banner made just for your wedding — the bride and groom's names leading the procession, so everyone knows whose baraat is on its way.",
+    body: "Tell us the names, the wedding date and any message you'd like, and we'll prepare a customized banner that leads the baraat with the band. Ask us on WhatsApp about designs and sizes.",
+    inclusions: [
+      "Bride & groom names",
+      "Wedding date or your own message",
+      "Leads the baraat procession",
+      "Made for photos & videos",
+      "Designed with you on WhatsApp",
+      "Add to any package",
+    ],
+    hero: { photo: "dream-baraat-banner" },
+    faqs: [
+      [
+        "What can the banner say?",
+        "The bride and groom's names, the wedding date or a short message of your choice — tell us what you'd like.",
+      ],
+      ["Can I add it to a package?", "Yes — the banner can be added to any package."],
+      ["How do I order one?", ASK],
     ],
   },
   {
@@ -369,11 +819,11 @@ const services: SeedService[] = [
   },
   {
     slug: "tasha-players",
-    title: "Tasha Players",
-    h1: "Tasha players for your baraat in Delhi",
-    seoTitle: "Tasha Players for Baraat in Delhi",
+    title: "Tasha Party",
+    h1: "Tasha party for your baraat in Delhi",
+    seoTitle: "Tasha Party for Baraat in Delhi",
     seoDescription:
-      "Hire tasha players for baraat celebrations in Delhi NCR with Taj Band — crisp, fast tasha rhythms that play alongside the dhol and brass band.",
+      "Hire a tasha party for baraat celebrations in Delhi NCR with Taj Band — crisp, fast tasha rhythms that play alongside the dhol and brass band.",
     shortDescription: "Crisp, fast tasha rhythms that set the pace of the baraat.",
     intro:
       "The sharp, fast beat of the tasha — the drum that sets the pace for the whole procession.",
@@ -401,140 +851,7 @@ const services: SeedService[] = [
         "Can tasha play with dhol?",
         "Yes — tasha and dhol are traditionally played together, and our tasha party plays alongside the dhol and brass band.",
       ],
-      ["How do I book tasha players?", ASK],
-    ],
-  },
-  {
-    slug: "dj-on-wheels",
-    title: "DJ on Wheels",
-    h1: "DJ on wheels for your wedding in Delhi",
-    seoTitle: "DJ on Wheels for Wedding in Delhi",
-    seoDescription:
-      "Make your baraat unforgettable with Taj Band's DJ on wheels in Delhi NCR — a loader or 22 ft truck DJ with JBL sound, lights and a professional DJ.",
-    shortDescription: "Mobile DJ on a loader or 22 ft truck, played by a professional DJ.",
-    intro:
-      "A moving DJ stage that travels with your baraat — played by a professional DJ, with JBL sound, RCF line arrays and the groom's name in lights.",
-    body: "Duke's and Majestic use a DJ on a small loader. Royal's, Prestige, The Taj and Carnival step up to a 22 ft truck with a 4-side truss. Every DJ comes with LED and sharpy lights, a silent genset and the groom's name highlighted in lighting letters.",
-    inclusions: [
-      "Small loader or 22 ft truck",
-      "4-side truss on the truck DJ",
-      "Professional DJ player",
-      "JBL sound system with RCF line array",
-      "LED & sharpy lights, silent genset",
-      "Groom's name in lighting letters",
-    ],
-    hero: { photo: "groom-name-lighting-letters" },
-    faqs: [
-      [
-        "Which packages include DJ on wheels?",
-        "Duke's and Majestic (small loader), and Royal's, Prestige, The Taj and Carnival (22 ft truck with a 4-side truss).",
-      ],
-      [
-        "Who plays the music?",
-        "A professional DJ travels on the vehicle and plays your baraat set, alongside the brass band and dhol.",
-      ],
-      [
-        "Are CO2 jets and perfume fog available?",
-        "CO2 jets and perfume fog on the DJ are included in The Taj and Carnival, and can be added to other packages.",
-      ],
-    ],
-  },
-  {
-    slug: "baraat-anchors",
-    title: "Male & Female Anchors",
-    h1: "Male and female anchors for your baraat in Delhi",
-    seoTitle: "Male and Female Anchors for Baraat in Delhi",
-    seoDescription:
-      "Book male and female anchors for baraat celebrations in Delhi NCR with Taj Band — professional hosts who announce the groom and keep the energy high.",
-    shortDescription: "Professional anchors to host the baraat and keep the energy high.",
-    intro:
-      "Professional male and female anchors who host the baraat, keep the energy high and bring both families into the celebration.",
-    body: "Our anchors work alongside the band and DJ — announcing the groom's arrival, getting the families dancing and keeping the procession on time. Book a male anchor, a female anchor or a pair.",
-    inclusions: [
-      "Male, female or a pair of anchors",
-      "Hosting & announcements",
-      "Groom's entry announcement",
-      "Gets both families dancing",
-      "Keeps the baraat on schedule",
-      "Works with the band & DJ",
-    ],
-    hero: {
-      sample: [
-        "1695147964022-8b2ebd45e343",
-        "Wedding host speaking on a microphone beside the bride",
-      ],
-    },
-    faqs: [
-      ["Can I book both a male and a female anchor?", "Yes — book one anchor or a pair."],
-      [
-        "Do the anchors work with the band and DJ?",
-        "Yes, they coordinate with the band and DJ so the music and announcements flow together.",
-      ],
-      ["How do I book an anchor?", ASK],
-    ],
-  },
-  {
-    slug: "wedding-lighting",
-    title: "Fancy Lights",
-    h1: "Fancy lights for your wedding baraat in Delhi",
-    seoTitle: "Fancy Lights for Wedding in Delhi",
-    seoDescription:
-      "Light up your baraat in Delhi NCR with Taj Band's fancy lights — 8 to 30 double-floor umbrella lights, LED and sharpy lights and the groom's name in lights.",
-    shortDescription: "Double-floor umbrella lights, LED & sharpy lights and name letters.",
-    intro:
-      "Double-floor umbrella lights carried along the route, LED and sharpy lights on the DJ, and the groom's name — say, “Taj Ki Baraat” — in lighting letters.",
-    body: "Packages include 8 to 30 double-floor umbrella lights. From Duke's upwards you also get LED and sharpy lights on a silent genset, plus the groom's name in lighting letters.",
-    inclusions: [
-      "8 to 30 double-floor umbrella lights",
-      "LED & sharpy lights",
-      "Silent genset",
-      "Groom's name in lighting letters",
-      "Lights carried along the route",
-      "More umbrella lights on request",
-    ],
-    hero: { photo: "umbrella-lights-night" },
-    faqs: [
-      [
-        "How many umbrella lights are included?",
-        "King's, Duke's and Majestic have 8, Royal's 10, Knight's 12, Prestige 16, The Taj 20 and Carnival 30 double-floor umbrella lights.",
-      ],
-      ["Is the generator noisy?", "No — our lights run on a silent genset."],
-      [
-        "Can you write the groom's name in lights?",
-        "Yes. From Duke's upwards the groom's name (for example “Taj Ki Baraat”) is highlighted in lighting letters.",
-      ],
-    ],
-  },
-  {
-    slug: "sfx-effects",
-    title: "SFX Effects",
-    h1: "SFX for your wedding in Delhi",
-    seoTitle: "SFX for Wedding in Delhi",
-    seoDescription:
-      "Make your baraat spectacular with special effects by Taj Band in Delhi NCR — cold pyros, CO2 jets, confetti, perfume fog and rose-petal shots.",
-    shortDescription: "Cold pyros, CO2 jets, confetti and perfume fog for the big moments.",
-    intro:
-      "Make the big moments land — cold pyros, CO2 jets, confetti and perfume fog timed to the groom's entry and the baraat's arrival.",
-    body: "Our special-effects crew adds cold pyros, CO2 jets, confetti shots, perfume fog and rose-petal showers at the moments that matter, running together with the DJ on wheels and lights for a show-stopping procession.",
-    inclusions: [
-      "Hand pyros & cold pyros",
-      "CO2 jets on the DJ",
-      "Confetti shots",
-      "Perfume fog",
-      "Rose-petal shots",
-      "Timed to your big moments",
-    ],
-    hero: { photo: "sfx-pyro-name-board" },
-    faqs: [
-      [
-        "Which packages include effects?",
-        "Knight's to Prestige include a CO2 & confetti gun; The Taj adds CO2 jets and perfume fog on the DJ; Carnival adds CO2 and confetti for the complete baraat plus rose-petal shots.",
-      ],
-      ["Can I add effects to any package?", `Yes. ${ASK}`],
-      [
-        "Does my venue allow pyros?",
-        "Rules differ by venue — tell us where the baraat is and we'll plan effects that fit.",
-      ],
+      ["How do I book a tasha party?", ASK],
     ],
   },
   {
@@ -618,7 +935,7 @@ const services: SeedService[] = [
       "Handlers with the horses",
       "Add to any package",
     ],
-    hero: { photo: "baggi-two-horses" },
+    hero: { photo: "escort-riders-white-horses" },
     faqs: [
       ["Do the horses come with handlers?", "Yes, our handlers come with the horses."],
       [
@@ -626,100 +943,6 @@ const services: SeedService[] = [
         "Carnival includes two riders in presidential-guard costume on horseback, plus a 4-horse baggi with an attached roof.",
       ],
       ["How do I book horses for the baraat?", ASK],
-    ],
-  },
-  {
-    slug: "baggi",
-    title: "Flower Baggi",
-    h1: "Baggi with original flowers for your wedding in Delhi",
-    seoTitle: "Baggi with Original Flowers for Wedding in Delhi",
-    seoDescription:
-      "Add traditional elegance to your wedding in Delhi NCR with a horse-drawn baggi decorated with real flowers from Taj Band — 2-horse or 4-horse.",
-    shortDescription: "Horse-drawn baggi decorated with real flowers.",
-    intro: "Add traditional elegance with a horse-drawn baggi decorated with fresh, real flowers.",
-    body: "Every package includes one vintage car or a 2-horse baggi decorated with real flowers. Carnival upgrades to a 4-horse baggi with an attached roof, escorted by two riders in presidential-guard costume.",
-    inclusions: [
-      "2-horse baggi in every package",
-      "Decorated with real flowers",
-      "4-horse roofed baggi (Carnival)",
-      "Riders in presidential-guard costume (Carnival)",
-      "Groom's grand entry",
-      "Photo-ready styling",
-    ],
-    hero: { photo: "couple-floral-baggi-confetti" },
-    faqs: [
-      ["Are the flowers real?", "Yes — our baggis are decorated with real, fresh flowers."],
-      [
-        "Which package has the 4-horse baggi?",
-        "Carnival, with an attached roof and two riders in presidential-guard costume on horseback.",
-      ],
-      [
-        "Can I choose a vintage car instead?",
-        "Yes — packages include a vintage car or a 2-horse baggi; pick the one you like.",
-      ],
-    ],
-  },
-  {
-    slug: "vintage-cars",
-    title: "Vintage Cars",
-    h1: "Vintage car rental for your baraat in Delhi",
-    seoTitle: "Vintage Cars Rental for Baraat in Delhi",
-    seoDescription:
-      "Choose a vintage car for your wedding baraat in Delhi NCR with Taj Band — classic cars decorated with real flowers for a timeless entry for the groom.",
-    shortDescription: "Classic vintage cars decorated with flowers for the groom.",
-    intro:
-      "Arrive in style in a classic vintage car decorated with flowers — a timeless entry for the groom.",
-    body: "Every package from King's to The Taj includes one vintage car or a 2-horse baggi decorated with real flowers, so you can choose the car for a classic entry.",
-    inclusions: [
-      "Classic vintage car",
-      "Decorated with real flowers",
-      "Included in King's to The Taj",
-      "Groom's grand entry",
-      "Drives with the baraat",
-      "Photo-ready styling",
-    ],
-    hero: { photo: "white-vintage-car" },
-    faqs: [
-      [
-        "Is a vintage car included in the packages?",
-        "Yes — King's to The Taj include one vintage car or a 2-horse baggi; choose the car.",
-      ],
-      ["Are the decorations real flowers?", "Yes, cars are decorated with real flowers."],
-      [
-        "Do you have modern luxury cars too?",
-        "Yes — see Luxury Cars for the groom, or ask us on WhatsApp.",
-      ],
-    ],
-  },
-  {
-    slug: "luxury-cars",
-    title: "Luxury Cars",
-    h1: "Luxury car rental for the groom in Delhi",
-    seoTitle: "Luxury Cars Rental for Groom in Delhi",
-    seoDescription:
-      "Taj Band arranges luxury cars for groom arrivals and weddings in Delhi NCR — make an unforgettable entry, decorated to match your celebration.",
-    shortDescription: "Luxury cars for the groom's arrival.",
-    intro:
-      "Make the groom's arrival unforgettable in a luxury car, decorated for the occasion if you like.",
-    body: "Taj Band arranges luxury cars for groom arrivals and weddings in Delhi NCR. Tell us the look you want and your date, and we'll share the cars available.",
-    inclusions: [
-      "Luxury car for the groom",
-      "Decoration on request",
-      "Groom's arrival & venue entry",
-      "Matches your theme",
-      "Delhi-NCR weddings",
-      "Book with any package",
-    ],
-    hero: {
-      sample: ["1760188281860-8779d86f0b5d", "Luxury car with flowers on the passenger seat"],
-    },
-    faqs: [
-      [
-        "Which cars are available?",
-        "Availability changes by date — send your date on WhatsApp and we'll share the options.",
-      ],
-      ["Can the car be decorated?", "Yes — tell us your theme and we'll decorate it to match."],
-      ["Can I book a luxury car with a package?", `Yes. ${ASK}`],
     ],
   },
   {
@@ -803,70 +1026,6 @@ const services: SeedService[] = [
       ["Can we choose the colours?", "Yes — tell us your theme colours and we'll match them."],
       ["How many pagdis can you arrange?", `Tell us your guest count. ${ASK}`],
       ["Can I add pagdis to a package?", "Yes, pagdis can be added to any package."],
-    ],
-  },
-  {
-    slug: "bar-on-wheels",
-    title: "Bar on Wheels",
-    h1: "Bar on wheels for your wedding in Delhi",
-    seoTitle: "Bar on Wheels for Wedding in Delhi",
-    seoDescription:
-      "Explore bar on wheels for suitable wedding events in Delhi NCR with Taj Band — an illuminated bar that rolls with the baraat, band and DJ.",
-    shortDescription: "An illuminated bar on wheels that moves with the baraat.",
-    intro:
-      "A lit-up bar on wheels that rolls with the procession — a fun stop for the baraatis on the way to the venue.",
-    body: "Explore bar on wheels arrangements for suitable wedding events in Delhi NCR. The bar is decorated with lights and moves with the band and DJ; drinks and serving follow your arrangements and the venue's rules.",
-    inclusions: [
-      "Illuminated bar on wheels",
-      "Moves with the procession",
-      "Decorated with lights",
-      "Fits with the band & DJ",
-      "Sheesha on wheels also available",
-      "Add to any package",
-    ],
-    hero: { photo: "bar-on-wheels" },
-    faqs: [
-      [
-        "Who arranges the drinks?",
-        "Drinks and serving follow your arrangements and the venue's rules — tell us your plan and we'll set up the bar on wheels to match.",
-      ],
-      [
-        "Can it join any baraat?",
-        "Where the venue and route allow it — share yours and we'll confirm.",
-      ],
-      ["How do I book it?", ASK],
-    ],
-  },
-  {
-    slug: "custom-baraat",
-    title: "Customized Baraat",
-    h1: "Customized baraat arrangements in Delhi",
-    seoTitle: "Customized Baraat Arrangements in Delhi",
-    seoDescription:
-      "Taj Band creates customized baraat arrangements in Delhi NCR — choose the band, dhol, DJ on wheels, lights, the groom's ride and effects.",
-    shortDescription: "Mix band, dhol, DJ, lights, rides and effects your way.",
-    intro:
-      "Your baraat, your way — Taj Band creates customized baraat arrangements to match your preferences.",
-    body: "Start from any package or build from scratch: choose the brass band size, dhol styles, DJ on wheels, umbrella lights, the groom's ride and special effects. We plan it all as one procession with one team.",
-    inclusions: [
-      "Choose your band size",
-      "Dhol, Nashik dhol & tasha",
-      "DJ on wheels & lights",
-      "Ghodi, baggi or cars",
-      "Carnival artists, SFX & confetti",
-      "One team, one plan",
-    ],
-    hero: { photo: "baraat-procession-confetti" },
-    faqs: [
-      ["Can I change a package?", "Yes — every package can be customised."],
-      [
-        "How do I start?",
-        "Send your date, venue and wishlist on WhatsApp and we'll suggest the right setup.",
-      ],
-      [
-        "Can you plan everything for the baraat?",
-        "Yes — band, dhol, DJ, lights, rides and effects come from one team.",
-      ],
     ],
   },
   {
@@ -1038,7 +1197,22 @@ const packages = [
       "6 bride & groom name crystals",
     ],
   },
+  {
+    slug: "customized-baraat",
+    name: "Customized Baraat",
+    tagline: "Your baraat, your way — pick every element",
+    inclusions: [
+      "Brass band of 11, 15, 21 or 31 musicians",
+      "DJ on wheels on a small loader or a 22 ft truck",
+      "Professional dhol, Nashik dhol or a tasha party",
+      "Ghodi, flower baggi, vintage or luxury car",
+      "Umbrella lights, flower chattar & SFX effects",
+      "Anchors, bar on wheels, pagdis & a name banner",
+    ],
+  },
 ];
+/** Listed in the home page "Packages" section. */
+const homePackageSlugs = new Set(["kings", "royals", "customized-baraat"]);
 /** Slugs from the first seed, before the client's real packages were known. */
 const legacyPackageSlugs = ["classic", "royal", "grand"];
 
@@ -1046,7 +1220,17 @@ const legacyPackageSlugs = ["classic", "royal", "grand"];
 const comparison: [string, string[]][] = [
   [
     "Traditional brass band",
-    ["11 men", "15 men", "—", "—", "11 men", "11 men", "21 men", "31 men"],
+    [
+      "11 men",
+      "15 men",
+      "—",
+      "—",
+      "11 men",
+      "11 men",
+      "21 men",
+      "31 men",
+      "11–31 men, your choice",
+    ],
   ],
   [
     "DJ on wheels",
@@ -1059,10 +1243,27 @@ const comparison: [string, string[]][] = [
       "22 ft truck",
       "22 ft truck",
       "22 ft truck",
+      "Loader or truck, if you like",
     ],
   ],
-  ["Dhol players", ["4", "4", "5", "5", "5", "5", "5", "21 (dhol, tasa & Nashik)"]],
-  ["Double-floor umbrella lights", ["8", "12", "8", "10", "8", "16", "20", "30"]],
+  [
+    "Dhol players",
+    [
+      "4",
+      "4",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "21 (dhol, tasa & Nashik)",
+      "Dhol, tasa or Nashik — your pick",
+    ],
+  ],
+  [
+    "Double-floor umbrella lights",
+    ["8", "12", "8", "10", "8", "16", "20", "30", "As many as you need"],
+  ],
   [
     "Vintage car / baggi",
     [
@@ -1074,17 +1275,38 @@ const comparison: [string, string[]][] = [
       "Car or 2-horse baggi",
       "Car or 2-horse baggi",
       "4-horse roofed baggi",
+      "Ghodi, baggi, vintage or luxury car",
     ],
   ],
-  ["Groom's name in lights", ["—", "—", "✓", "✓", "✓", "✓", "✓", "✓"]],
-  ["LED & sharpy lights, JBL sound", ["—", "—", "✓", "✓", "✓", "✓", "✓", "✓"]],
+  ["Groom's name in lights", ["—", "—", "✓", "✓", "✓", "✓", "✓", "✓", "Optional"]],
+  ["LED & sharpy lights, JBL sound", ["—", "—", "✓", "✓", "✓", "✓", "✓", "✓", "Optional"]],
   [
     "CO2 & confetti",
-    ["—", "✓", "✓", "✓", "✓", "✓", "✓ + CO2 jets & fog", "✓ + jets, fog & rose petals"],
+    [
+      "—",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓",
+      "✓ + CO2 jets & fog",
+      "✓ + jets, fog & rose petals",
+      "Optional, plus any SFX",
+    ],
   ],
   [
     "Extras",
-    ["—", "—", "—", "—", "—", "—", "6 name crystals", "Carnival artists, riders, 6 name crystals"],
+    [
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "6 name crystals",
+      "Carnival artists, riders, 6 name crystals",
+      "Anchors, bar on wheels, banner & more",
+    ],
   ],
 ];
 
@@ -1175,6 +1397,59 @@ const reviews: { author: string; meta: string | null; text: string; featured: bo
 ];
 
 const gallery: [PhotoName, GalleryCategory, string | null][] = [
+  // Newest photos first: the first six linked to a service fill its page.
+  ["band-red-guards-name-signs", "BAND", "bride-groom-banner"],
+  ["flower-baggi-garlands-day", "CARS_CHATTAR", "baggi"],
+  ["red-vintage-car-groom-family", "CARS_CHATTAR", "vintage-cars"],
+  ["taj-band-drummer-uniform", "BAND", "brass-band-baraat"],
+  ["red-audi-convertible-flowers", "CARS_CHATTAR", "luxury-cars"],
+  ["groom-baggi-cold-pyro-arch", "LIGHTING", "sfx-effects"],
+  ["royal-standard-bearers-night", "BAND", "custom-baraat"],
+  ["groom-flower-baggi-name-sign", "CARS_CHATTAR", "baggi"],
+  ["escort-riders-white-horses", "CARS_CHATTAR", "horse-rental"],
+  ["decorated-camel-closeup", "BARAAT", "custom-baraat"],
+  ["red-vintage-car-flower-garland", "CARS_CHATTAR", "vintage-cars"],
+  ["bar-on-wheels-vintage-car", "BARAAT", "bar-on-wheels"],
+  ["trumpet-player-green", "BAND", "brass-band-baraat"],
+  ["decorated-white-ghodi", "CARS_CHATTAR", "ghodi"],
+  ["royal-flower-baggi-chattars", "CARS_CHATTAR", "baggi"],
+  ["white-vintage-car-baraat-family", "CARS_CHATTAR", "vintage-cars"],
+  ["vintage-car-flower-chattars", "CARS_CHATTAR", "flower-chattar"],
+  ["white-jaguar-flowers", "CARS_CHATTAR", "luxury-cars"],
+  ["pagdi-red-yellow-stripes", "BARAAT", "pagdi"],
+  ["trumpet-player-royal-blue", "BAND", "brass-band-baraat"],
+  ["flower-baggi-orchid-garlands", "CARS_CHATTAR", "baggi"],
+  ["red-vintage-car-flowers-night", "CARS_CHATTAR", "vintage-cars"],
+  ["flag-bearers-red-uniforms", "BAND", "custom-baraat"],
+  ["bar-on-wheels-counter", "BARAAT", "bar-on-wheels"],
+  ["ghodi-handler-saddle-cloth", "CARS_CHATTAR", "ghodi"],
+  ["white-jaguar-flower-decor", "CARS_CHATTAR", "luxury-cars"],
+  ["decorated-camel", "BARAAT", "custom-baraat"],
+  ["trumpet-player-maroon", "BAND", "brass-band-baraat"],
+  ["flower-baggi-venue", "CARS_CHATTAR", "baggi"],
+  ["white-vintage-car-venue", "CARS_CHATTAR", "vintage-cars"],
+  ["pagdi-pink-mirror-work", "BARAAT", "pagdi"],
+  ["red-audi-convertible", "CARS_CHATTAR", "luxury-cars"],
+  ["guards-black-gold-banners", "BAND", "custom-baraat"],
+  ["flower-baggi-gurgaon-venue", "CARS_CHATTAR", "baggi"],
+  ["red-vintage-car-night-venue", "CARS_CHATTAR", "vintage-cars"],
+  ["bar-on-wheels-canopy", "BARAAT", "bar-on-wheels"],
+  ["band-uniform-royal-blue", "BAND", null],
+  ["red-mercedes-coupe", "CARS_CHATTAR", "luxury-cars"],
+  ["baggi-procession-night", "CARS_CHATTAR", "baggi"],
+  ["golden-vintage-car", "CARS_CHATTAR", "vintage-cars"],
+  ["decorated-camel-venue", "BARAAT", "custom-baraat"],
+  ["pagdi-pink-leheriya", "BARAAT", "pagdi"],
+  ["band-uniform-maroon", "BAND", null],
+  ["flower-baggi-night-lights", "CARS_CHATTAR", "baggi"],
+  ["red-vintage-convertible", "CARS_CHATTAR", "vintage-cars"],
+  ["white-horse", "CARS_CHATTAR", "horse-rental"],
+  ["band-uniform-green", "BAND", null],
+  ["white-vintage-tourer-petals", "CARS_CHATTAR", "vintage-cars"],
+  ["pagdi-red-bandhani", "BARAAT", "pagdi"],
+  ["band-uniform-red", "BAND", null],
+  ["white-vintage-tourer", "CARS_CHATTAR", "vintage-cars"],
+  ["band-uniform-navy-cap", "BAND", null],
   ["groom-chattar-sparklers", "CARS_CHATTAR", "flower-chattar"],
   ["red-vintage-car-pink-flowers", "CARS_CHATTAR", "vintage-cars"],
   ["band-navy-gold-uniform", "BAND", "brass-band-baraat"],
@@ -1293,6 +1568,8 @@ async function main() {
     // Resolves to the "Taj Band - Old is Gold" listing at the Tagore Garden address.
     mapEmbedUrl: "https://www.google.com/maps?q=Taj+Band+-+Tagore+Garden,+New+Delhi&output=embed",
     googleProfileUrl: "https://www.google.com/maps/place/?q=place_id:ChIJS3CRffoDDTkRdVeblvNcMWI",
+    // Same listing, for the automatic Google reviews check (needs GOOGLE_PLACES_API_KEY).
+    googlePlaceId: "ChIJS3CRffoDDTkRdVeblvNcMWI",
     foundedYear: 1946,
     weddingsPerformed: null,
     netflixUrl: null,
@@ -1301,6 +1578,9 @@ async function main() {
       facebook: "https://www.facebook.com/tajbandofficial",
       youtube: "https://www.youtube.com/@tajbandofficial",
     },
+    // Videos page source; new uploads are added hourly (Admin → Videos).
+    videosChannelUrl: "https://www.youtube.com/@Tajinfotainment",
+    youtubeChannelId: "UCvtcGvtCK2xPoyhx5Nmev6g",
     seoDescription:
       "Taj Band, New Delhi — brass band, dhol, DJ on wheels, umbrella lights, vintage cars and baggi since 1946. One booking for your whole baraat across Delhi-NCR.",
     ogImageId: shareImage.id,
@@ -1385,7 +1665,14 @@ async function main() {
     await prisma.package.deleteMany({ where: { slug: { in: legacyPackageSlugs } } });
   for (const [order, p] of packages.entries()) {
     // Prices aren't on the client's site: "Price on request" until confirmed.
-    const data = { ...p, highlighted: false, startingPrice: null, order, published: true };
+    const data = {
+      ...p,
+      highlighted: false,
+      showOnHome: homePackageSlugs.has(p.slug),
+      startingPrice: null,
+      order,
+      published: true,
+    };
     await prisma.package.upsert({
       where: { slug: p.slug },
       create: data,

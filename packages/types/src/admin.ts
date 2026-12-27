@@ -59,6 +59,7 @@ export type AdminPackage = Timestamps &
     priceNote: string | null;
     inclusions: string[];
     highlighted: boolean;
+    showOnHome: boolean;
     services: { id: string; title: string }[];
   };
 
@@ -90,6 +91,8 @@ export type AdminGalleryItem = Timestamps &
     mediaId: string | null;
     media: AdminMedia | null;
     youtubeId: string | null;
+    /** Videos only: landscape video or vertical Short. */
+    videoFormat: "FULL" | "SHORT";
     caption: string | null;
     serviceId: string | null;
     service: Ref | null;
@@ -108,8 +111,28 @@ export type AdminReview = Timestamps &
     imageId: string | null;
     image: AdminMedia | null;
     eventDate: string | null;
+    /** When it was written; shown on the card. */
+    postedAt: string | null;
+    /** Set on reviews imported from Google. */
+    googleId: string | null;
+    authorUrl: string | null;
     featured: boolean;
   };
+
+export type AdminBlogPost = Timestamps & {
+  id: string;
+  slug: string;
+  title: string;
+  excerpt: string;
+  body: string;
+  coverImageId: string | null;
+  coverImage: AdminMedia | null;
+  author: string | null;
+  publishedAt: string;
+  published: boolean;
+  seoTitle: string | null;
+  seoDescription: string | null;
+};
 
 export type AdminFaq = Timestamps &
   Ordered & {
@@ -181,7 +204,50 @@ export type AdminSettings = {
   serviceAreas: string[];
   ticker: string[];
   whatsappDefaultMessage: string;
+  /** Videos page (Admin → Videos). */
+  videosFullLimit: number;
+  videosShortsLimit: number;
+  galleryVideosLimit: number;
+  videosChannelUrl: string | null;
+  youtubeChannelId: string | null;
+  youtubeAutoImport: boolean;
+  googlePlaceId: string | null;
+  googleReviewsAutoImport: boolean;
+  googleReviewsMinRating: number;
   updatedAt: string;
+};
+
+/** The automatic Google reviews check (GET/POST /admin/google-reviews-sync). */
+export type AdminGoogleReviewsSync = {
+  /** Whether GOOGLE_PLACES_API_KEY is set on the server. */
+  apiKeySet: boolean;
+  placeId: string | null;
+  autoImport: boolean;
+  running: boolean;
+  /** Last check, successful or not. */
+  checkedAt: string | null;
+  /** Date of the newest review seen so far. */
+  newestReviewAt: string | null;
+  /** Reviews added by the last successful check. */
+  lastAdded: number;
+  /** Why the last check failed; null when it worked. */
+  lastError: string | null;
+};
+
+/** The automatic YouTube check (GET/POST /admin/youtube-sync). */
+export type AdminYoutubeSync = {
+  /** UC… id of the channel in Admin → Videos; null when none is set. */
+  channelId: string | null;
+  autoImport: boolean;
+  running: boolean;
+  /** Last check, successful or not. */
+  checkedAt: string | null;
+  /** Publish date of the newest upload seen so far. */
+  newestUploadAt: string | null;
+  /** Videos added by the last successful check. */
+  lastAdded: number;
+  /** Why the last check failed; null when it worked. */
+  lastError: string | null;
 };
 
 /** A fixed page's editable content; `id` is the page key. */

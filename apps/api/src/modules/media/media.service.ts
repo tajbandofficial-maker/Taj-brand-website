@@ -29,6 +29,7 @@ const usageCount = {
       pageOgImages: true,
       serviceOgImages: true,
       siteOgImages: true,
+      blogCovers: true,
     },
   },
 } as const;

@@ -16,6 +16,27 @@ export const socialsSchema = z.object({
 });
 export type Socials = z.infer<typeof socialsSchema>;
 
+/** Videos page settings (Admin → Videos). */
+export const videoSettingsSchema = z.object({
+  /** YouTube channel the videos come from (the page's "More on YouTube" button). */
+  channelUrl: z.string().nullable(),
+  /** Newest full videos shown on /videos. */
+  fullLimit: z.number().int(),
+  /** Newest Shorts shown on /videos. */
+  shortsLimit: z.number().int(),
+  /** Full videos previewed on /gallery; 0 hides the block. */
+  galleryLimit: z.number().int(),
+});
+export type VideoSettings = z.infer<typeof videoSettingsSchema>;
+
+/** Used until the API sends `videos` (e.g. cached settings from before it existed). */
+export const defaultVideoSettings: VideoSettings = {
+  channelUrl: null,
+  fullLimit: 10,
+  shortsLimit: 20,
+  galleryLimit: 6,
+};
+
 /** Public shape of the SiteSettings singleton (mirrors the Prisma model). */
 export const siteSettingsSchema = z.object({
   businessName: z.string(),
@@ -40,6 +61,7 @@ export const siteSettingsSchema = z.object({
   weddingsPerformed: z.number().int().nullable(),
   netflixUrl: z.string().nullable(),
   socials: socialsSchema,
+  videos: videoSettingsSchema,
   serviceAreas: z.array(z.string()),
   whatsappDefaultMessage: z.string(),
   /** Words in the home page gold ticker. */
