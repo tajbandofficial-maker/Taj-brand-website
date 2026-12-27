@@ -746,6 +746,7 @@ Each app validates its env with zod at startup and **refuses to boot** if invali
 | `TURNSTILE_SECRET_KEY`                                                                         |                                        | siteverify         |
 | `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET`, `R2_PUBLIC_BASE_URL` |                                        | media              |
 | `RESEND_API_KEY`, `MAIL_FROM`, `INQUIRY_NOTIFY_EMAILS`                                         |                                        | notifications      |
+| `GOOGLE_PLACES_API_KEY`                                                                        | Places API (New) enabled               | Google reviews     |
 | `SEED_ADMIN_EMAIL`, `SEED_ADMIN_PASSWORD`                                                      |                                        | seed only          |
 | `SWAGGER_ENABLED`                                                                              | `false` in prod                        |                    |
 

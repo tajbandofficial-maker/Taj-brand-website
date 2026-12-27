@@ -19,6 +19,7 @@ export class CreatePackageDto {
   @OptionalText(120) priceNote?: string | null;
   @StringList(20, 160) inclusions!: string[];
   @Flag() highlighted?: boolean;
+  @Flag() showOnHome?: boolean;
   @Flag() published?: boolean;
   @IdList() serviceIds?: string[];
 }

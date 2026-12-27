@@ -289,11 +289,58 @@ export const pageDefs = {
         "Videos load only when tapped, so the page stays fast.",
         300,
       ),
+      videosLink: text(
+        "Videos",
+        "Link to the Videos page",
+        "All videos & shorts",
+        40,
+        "How many full videos show here is set in Admin → Videos.",
+      ),
     },
     seo: {
       title: "Baraat Photos & Videos in Delhi",
       description:
         "Photos and videos of Taj Band baraats across Delhi-NCR: brass band, dhol, DJ on wheels, umbrella lights, vintage cars and baggi.",
+    },
+  },
+  videos: {
+    label: "Videos",
+    path: "/videos",
+    fields: {
+      eyebrow: text("Top of page", "Small heading", "Videos"),
+      title: text("Top of page", "Main heading", "Watch Taj Band live"),
+      text: para(
+        "Top of page",
+        "Intro text",
+        "Full performances and quick shorts from our baraats, weddings and bhajan sandhyas. Videos load only when tapped, so the page stays fast.",
+        300,
+      ),
+      fullTitle: text(
+        "Full videos",
+        "Heading",
+        "Full videos",
+        80,
+        "How many show is set in Admin → Videos.",
+      ),
+      shortsTitle: text(
+        "Shorts",
+        "Heading",
+        "Shorts",
+        80,
+        "How many show is set in Admin → Videos.",
+      ),
+      channelButton: text(
+        "Shorts",
+        "YouTube button",
+        "More on our YouTube channel",
+        40,
+        "Links to the channel set in Admin → Videos.",
+      ),
+    },
+    seo: {
+      title: "Taj Band Videos & Shorts",
+      description:
+        "Watch Taj Band perform: full baraat and wedding videos, bhajans and live shows, plus quick YouTube shorts from the band.",
     },
   },
   reviews: {
@@ -309,6 +356,38 @@ export const pageDefs = {
       title: "Reviews — Wedding Band in Delhi",
       description:
         "What families say about Taj Band — Google reviews from weddings, baraats, receptions and religious functions across Delhi.",
+    },
+  },
+  blog: {
+    label: "Blog",
+    path: "/blog",
+    fields: {
+      eyebrow: text("Top of page", "Small heading", "Blog"),
+      title: text("Top of page", "Main heading", "Stories & ideas for your baraat"),
+      text: para(
+        "Top of page",
+        "Intro text",
+        "Wedding music ideas, baraat planning tips and stories from Taj Band celebrations since 1946.",
+        300,
+      ),
+      emptyText: text(
+        "Top of page",
+        "When there are no posts",
+        "Our first stories are on their way.",
+        160,
+      ),
+      ctaTitle: text(
+        "Each post",
+        "Bottom banner",
+        "Planning a baraat? Let's make it unforgettable.",
+        120,
+        "Shown at the end of every blog post.",
+      ),
+    },
+    seo: {
+      title: "Blog — Wedding Band & Baraat Ideas",
+      description:
+        "Baraat planning tips, wedding music ideas and stories from Taj Band, the wedding band from Delhi since 1946.",
     },
   },
   contact: {

@@ -10,7 +10,22 @@ import { ListScreen } from "../ListScreen";
 import { Thumb } from "../Thumb";
 import { categoryLabels } from "./gallery-meta";
 
-type Filter = "ALL" | AdminGalleryCategory;
+/** Photo categories, then videos split into full videos and Shorts. */
+type Filter = "ALL" | Exclude<AdminGalleryCategory, "VIDEO"> | "FULL" | "SHORT";
+
+const filters: { value: Filter; label: string }[] = [
+  { value: "ALL", label: "All" },
+  ...(Object.entries(categoryLabels) as [AdminGalleryCategory, string][])
+    .filter(([k]) => k !== "VIDEO")
+    .map(([value, label]) => ({ value: value as Filter, label })),
+  { value: "FULL", label: "Full videos" },
+  { value: "SHORT", label: "Shorts" },
+];
+
+const matches = (g: AdminGalleryItem, f: Filter) =>
+  f === "FULL" || f === "SHORT"
+    ? g.type === "VIDEO" && g.videoFormat === f
+    : g.type === "IMAGE" && g.category === f;
 
 export function GalleryList() {
   const [filter, setFilter] = useState<Filter>("ALL");
@@ -22,10 +37,10 @@ export function GalleryList() {
       description="Photos and videos for the Gallery page, the home page and service pages."
       newLabel="Add photo or video"
       emptyTitle="Nothing in this category yet"
-      filter={filter === "ALL" ? undefined : (g) => g.category === filter}
+      filter={filter === "ALL" ? undefined : (g) => matches(g, filter)}
       toolbar={
         <div role="group" aria-label="Filter by category" className="mb-4 flex flex-wrap gap-2">
-          {(["ALL", ...Object.keys(categoryLabels)] as Filter[]).map((c) => (
+          {filters.map(({ value: c, label }) => (
             <button
               key={c}
               type="button"
@@ -38,7 +53,7 @@ export function GalleryList() {
                   : "border-sand-300 bg-white hover:border-gold-500",
               )}
             >
-              {c === "ALL" ? "All" : categoryLabels[c]}
+              {label}
             </button>
           ))}
           {filter !== "ALL" && (
@@ -58,7 +73,9 @@ export function GalleryList() {
                 {g.caption || g.media?.alt || (g.type === "VIDEO" ? "Video" : "Photo")}
               </span>
               <span className="flex flex-wrap gap-1.5">
-                <Badge>{g.type === "VIDEO" ? "Video" : "Photo"}</Badge>
+                <Badge>
+                  {g.type === "IMAGE" ? "Photo" : g.videoFormat === "SHORT" ? "Short" : "Video"}
+                </Badge>
                 <Badge tone="info">{categoryLabels[g.category]}</Badge>
                 {g.service && <Badge tone="gold">{g.service.title}</Badge>}
               </span>

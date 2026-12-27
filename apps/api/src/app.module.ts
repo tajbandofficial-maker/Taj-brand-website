@@ -5,6 +5,7 @@ import { LoggerModule } from "nestjs-pino";
 
 import { type Env, validateEnv } from "./config/env.schema.js";
 import { AuthModule } from "./modules/auth/auth.module.js";
+import { BlogModule } from "./modules/blog/blog.module.js";
 import { CacheInvalidationModule } from "./modules/cache-invalidation/cache-invalidation.module.js";
 import { FaqsModule } from "./modules/faqs/faqs.module.js";
 import { GalleryModule } from "./modules/gallery/gallery.module.js";
@@ -55,6 +56,7 @@ import { PrismaModule } from "./prisma/prisma.module.js";
     PackagesModule,
     GalleryModule,
     ReviewsModule,
+    BlogModule,
     FaqsModule,
     SettingsModule,
     PagesModule,

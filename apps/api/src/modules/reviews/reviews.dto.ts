@@ -25,6 +25,15 @@ export class CreateReviewDto {
   @IsDateString()
   eventDate?: string | null;
 
+  @ApiPropertyOptional({
+    nullable: true,
+    example: "2026-03-14",
+    description: "When it was written",
+  })
+  @IsOptional()
+  @IsDateString()
+  postedAt?: string | null;
+
   @Flag() featured?: boolean;
   @Flag() published?: boolean;
 }

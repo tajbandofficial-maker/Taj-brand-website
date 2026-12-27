@@ -3,6 +3,7 @@ import { Type } from "class-transformer";
 import {
   ArrayMaxSize,
   IsArray,
+  IsInt,
   IsNumber,
   IsOptional,
   IsString,
@@ -16,6 +17,7 @@ import {
 } from "class-validator";
 
 import {
+  Flag,
   OptionalCount,
   OptionalId,
   OptionalText,
@@ -109,4 +111,42 @@ export class UpdateSettingsDto {
   @IsOptional() @StringList(20, 60) serviceAreas?: string[];
   @IsOptional() @StringList(20, 40) ticker?: string[];
   @OptionalText(300) whatsappDefaultMessage?: string;
+
+  // ── Videos page (Admin → Videos) ──
+  @ApiPropertyOptional({ minimum: 1, maximum: 60, description: "Newest full videos on /videos" })
+  @IsOptional()
+  @IsInt()
+  @Min(1)
+  @Max(60)
+  videosFullLimit?: number;
+
+  @ApiPropertyOptional({ minimum: 1, maximum: 60, description: "Newest Shorts on /videos" })
+  @IsOptional()
+  @IsInt()
+  @Min(1)
+  @Max(60)
+  videosShortsLimit?: number;
+
+  @ApiPropertyOptional({ minimum: 0, maximum: 24, description: "Full videos on /gallery; 0 hides" })
+  @IsOptional()
+  @IsInt()
+  @Min(0)
+  @Max(24)
+  galleryVideosLimit?: number;
+
+  /** Any YouTube channel link; resolved to its UC… id when saved. Null stops the YouTube check. */
+  @OptionalUrl() videosChannelUrl?: string | null;
+  @Flag() youtubeAutoImport?: boolean;
+
+  // ── Google reviews (Admin → Reviews → Google reviews) ──
+  /** A Place ID or a Google Maps link naming one; stored as the id. Null stops the check. */
+  @OptionalText(500) googlePlaceId?: string | null;
+  @Flag() googleReviewsAutoImport?: boolean;
+
+  @ApiPropertyOptional({ minimum: 1, maximum: 5, description: "Fewer stars: imported hidden" })
+  @IsOptional()
+  @IsInt()
+  @Min(1)
+  @Max(5)
+  googleReviewsMinRating?: number;
 }

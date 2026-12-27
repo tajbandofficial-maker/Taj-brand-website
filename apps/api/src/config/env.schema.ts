@@ -49,6 +49,11 @@ export const envSchema = z
     /** Our inbox: shown in emails, receives client replies, default alert recipient. */
     BUSINESS_EMAIL: z.email().optional(),
     INQUIRY_NOTIFY_EMAILS: z.string().optional(),
+    /**
+     * Google Maps Platform key with "Places API (New)" enabled: new Google reviews, rating and
+     * review count (Admin → Reviews → Google reviews). Optional: without it nothing is fetched.
+     */
+    GOOGLE_PLACES_API_KEY: z.string().optional(),
 
     SEED_ADMIN_EMAIL: z.email().optional(),
     /** Any length locally; 12+ characters in production (checked below). */

@@ -13,6 +13,7 @@ export type InvalidationEvent =
   | { entity: "package" | "addon" | "comparison" }
   | { entity: "gallery"; serviceSlugs?: string[] }
   | { entity: "review" }
+  | { entity: "post"; slugs: string[] } // old + new slug when renamed
   | { entity: "faq"; serviceSlugs: string[] } // empty = global FAQ
   | { entity: "page"; key: PageKey }
   | { entity: "settings" | "media" };
@@ -46,10 +47,15 @@ export function planInvalidation(
     case "gallery":
       return {
         tags: uniq(["gallery", ...(e.serviceSlugs ?? []).map((s) => `service:${s}`)]),
-        purge: uniq(["/", "/about", "/gallery", "/reviews", ...everyService]),
+        purge: uniq(["/", "/about", "/gallery", "/videos", "/reviews", ...everyService]),
       };
     case "review":
       return { tags: ["reviews"], purge: uniq(["/", "/about", "/reviews", ...everyService]) };
+    case "post":
+      return {
+        tags: uniq(["posts", ...e.slugs.map((s) => `post:${s}`)]),
+        purge: uniq(["/blog", ...e.slugs.map((s) => `/blog/${s}`), "/sitemap.xml"]),
+      };
     case "faq":
       return e.serviceSlugs.length > 0
         ? {

@@ -3,6 +3,7 @@
 import type { AdminMe, AdminStats } from "@taj/types";
 import { useQuery } from "@tanstack/react-query";
 import {
+  Clapperboard,
   ExternalLink,
   FileText,
   Gift,
@@ -14,6 +15,7 @@ import {
   Mail,
   Menu,
   Music,
+  Newspaper,
   Package,
   Settings,
   Star,
@@ -37,7 +39,9 @@ const nav = [
   { href: "/admin/packages/comparison", label: "Compare table", icon: Table2 },
   { href: "/admin/addons", label: "Add-ons", icon: Gift },
   { href: "/admin/gallery", label: "Gallery", icon: Images },
+  { href: "/admin/videos", label: "Videos", icon: Clapperboard },
   { href: "/admin/reviews", label: "Reviews", icon: Star },
+  { href: "/admin/posts", label: "Blog", icon: Newspaper },
   { href: "/admin/faqs", label: "FAQs", icon: HelpCircle },
   { href: "/admin/media", label: "Image library", icon: ImageIcon },
   { href: "/admin/settings", label: "Site settings", icon: Settings },

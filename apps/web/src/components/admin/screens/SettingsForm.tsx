@@ -3,6 +3,7 @@
 import type { AdminSettings } from "@taj/types";
 import { FieldArray, type FormikErrors, FormikProvider, useFormik } from "formik";
 import { Plus, Save, X } from "lucide-react";
+import Link from "next/link";
 
 import { AdminApiError, splitFieldErrors } from "@/lib/admin/api";
 import { blankToNull, required, toNumberOrNull } from "@/lib/admin/form";
@@ -299,7 +300,16 @@ export function SettingsForm() {
 
           <Panel
             title="Trust badges"
-            description="Shown on the home and reviews pages. Leave a field empty to hide that badge — only enter real, verifiable figures."
+            description={
+              <>
+                Shown on the home and reviews pages. Leave a field empty to hide that badge — only
+                enter real, verifiable figures. With{" "}
+                <Link href="/admin/reviews/google" className="font-semibold text-ink underline">
+                  Google reviews
+                </Link>{" "}
+                connected, the Google rating and review count update by themselves.
+              </>
+            }
           >
             <div className="grid gap-5 md:grid-cols-3">
               <TextField

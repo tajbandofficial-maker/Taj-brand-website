@@ -1,5 +1,7 @@
 import {
   type AddOn,
+  type BlogPost,
+  type BlogPostCard,
   type Faq,
   type GalleryImage,
   type GalleryVideo,
@@ -50,6 +52,13 @@ export function toSettings(
     weddingsPerformed: s.weddingsPerformed,
     netflixUrl: s.netflixUrl,
     socials: (s.socials ?? {}) as Socials,
+    // The channel id and auto-import switch stay admin-only.
+    videos: {
+      channelUrl: s.videosChannelUrl,
+      fullLimit: s.videosFullLimit,
+      shortsLimit: s.videosShortsLimit,
+      galleryLimit: s.galleryVideosLimit,
+    },
     serviceAreas: toStringList(s.serviceAreas),
     whatsappDefaultMessage: s.whatsappDefaultMessage,
     ticker: toStringList(s.ticker),
@@ -110,6 +119,7 @@ export const toPackage = (p: Prisma.PackageModel): Package => ({
   priceNote: p.priceNote,
   inclusions: toStringList(p.inclusions),
   highlighted: p.highlighted,
+  showOnHome: p.showOnHome,
 });
 
 export const toAddOn = (
@@ -133,10 +143,12 @@ export const toGalleryImage = (g: GalleryRow & { media: MediaRow }): GalleryImag
 });
 
 export const toGalleryVideo = (
-  g: Pick<GalleryRow, "id" | "caption" | "media"> & { youtubeId: string },
+  g: Pick<GalleryRow, "id" | "caption" | "media"> &
+    Partial<Pick<GalleryRow, "videoFormat">> & { youtubeId: string },
 ): GalleryVideo => ({
   id: g.id,
   title: g.caption ?? "Taj Band video",
+  format: g.videoFormat ?? "FULL",
   youtubeId: g.youtubeId,
   // Fall back to YouTube's own thumbnail when no poster was uploaded.
   poster: toImage(g.media) ?? {
@@ -155,6 +167,27 @@ export const toReview = (r: Prisma.ReviewModel & { image: MediaRow | null }): Re
   meta: r.meta,
   source: r.source,
   image: toImage(r.image),
+  date: r.postedAt?.toISOString() ?? null,
+  authorUrl: r.authorUrl,
+});
+
+type BlogRow = Prisma.BlogPostModel & { coverImage: MediaRow | null };
+
+export const toBlogPostCard = (p: BlogRow): BlogPostCard => ({
+  slug: p.slug,
+  title: p.title,
+  excerpt: p.excerpt,
+  image: toImage(p.coverImage),
+  author: p.author,
+  publishedAt: p.publishedAt.toISOString(),
+});
+
+export const toBlogPost = (p: BlogRow): BlogPost => ({
+  ...toBlogPostCard(p),
+  body: p.body,
+  seoTitle: p.seoTitle,
+  seoDescription: p.seoDescription,
+  updatedAt: p.updatedAt.toISOString(),
 });
 
 type PageRow = Prisma.PageContentModel & { heroImage: MediaRow | null; ogImage: MediaRow | null };

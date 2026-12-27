@@ -50,6 +50,9 @@ export default async function HomePage() {
   ]);
   const whatsappHref = buildWhatsAppUrl(settings.whatsapp, settings.whatsappDefaultMessage);
   const galleryPreview = gallery.slice(0, 5);
+  // Packages marked "Show on home page" (Admin → Packages); the first three if none are.
+  const marked = packages.filter((p) => p.showOnHome);
+  const homePackages = marked.length > 0 ? marked : packages.slice(0, 3);
   const [storyLead] = toParagraphs(about.text.story);
   const lineage = [
     about.text.gen1Name,
@@ -243,9 +246,14 @@ export default async function HomePage() {
           />
         </div>
         <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,280px),1fr))] gap-4">
-          {packages.slice(0, 3).map((p) => (
+          {homePackages.map((p) => (
             <PackageCard key={p.slug} pkg={p} whatsapp={settings.whatsapp} variant="teaser" />
           ))}
+        </div>
+        <div className="mt-8 flex justify-center">
+          <ButtonLink href="/packages" variant="outlineGold">
+            See all packages
+          </ButtonLink>
         </div>
       </Section>
 

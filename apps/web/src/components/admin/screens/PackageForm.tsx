@@ -24,6 +24,7 @@ type Values = {
   priceNote: string;
   inclusions: string[];
   highlighted: boolean;
+  showOnHome: boolean;
   published: boolean;
   serviceIds: string[];
 };
@@ -36,6 +37,7 @@ const toValues = (p?: AdminPackage): Values => ({
   priceNote: p?.priceNote ?? "",
   inclusions: p?.inclusions ?? [],
   highlighted: p?.highlighted ?? false,
+  showOnHome: p?.showOnHome ?? false,
   published: p?.published ?? false,
   serviceIds: p?.services.map((s) => s.id) ?? [],
 });
@@ -96,6 +98,11 @@ export function PackageForm({ id }: { id?: string }) {
             name="highlighted"
             label="Mark as “Most booked”"
             help="Highlights this package in gold. Use on one package only."
+          />
+          <SwitchField
+            name="showOnHome"
+            label="Show on home page"
+            help="Lists this package in the home page “Packages” section, in package order. Three fit in one row."
           />
           <div className="grid gap-5 md:grid-cols-2">
             <TextField

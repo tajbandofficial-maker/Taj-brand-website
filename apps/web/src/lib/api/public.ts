@@ -2,6 +2,8 @@ import "server-only";
 
 import {
   type AddOn,
+  type BlogPost,
+  type BlogPostCard,
   type GalleryImage,
   type GalleryVideo,
   type Package,
@@ -84,9 +86,28 @@ export function getHighProfileReviews(): Promise<Review[]> {
   return apiFetch("/public/reviews?source=HIGH_PROFILE", cached("reviews"));
 }
 
+/** Published blog posts, newest first. */
+export function getPosts(): Promise<BlogPostCard[]> {
+  return apiFetch("/public/posts", cached("posts"));
+}
+
+/** Returns null for unknown or unpublished slugs (the page then 404s). */
+export async function getPost(slug: string): Promise<BlogPost | null> {
+  try {
+    return await apiFetch(
+      `/public/posts/${encodeURIComponent(slug)}`,
+      cached("posts", `post:${slug}`),
+    );
+  } catch (err) {
+    if (err instanceof ApiError && err.status === 404) return null;
+    throw err;
+  }
+}
+
 export function getSitemapData(): Promise<{
   services: { slug: string; updatedAt: string }[];
+  posts?: { slug: string; updatedAt: string }[];
   siteUpdatedAt: string;
 }> {
-  return apiFetch("/public/sitemap", cached("services", "settings"));
+  return apiFetch("/public/sitemap", cached("services", "posts", "settings"));
 }

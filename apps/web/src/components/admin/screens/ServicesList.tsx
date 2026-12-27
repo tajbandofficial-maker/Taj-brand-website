@@ -11,7 +11,7 @@ export function ServicesList() {
     <ListScreen<AdminService>
       resource="services"
       title="Services"
-      description="Each service has its own page on the website. The order here is the order in menus and on the home page."
+      description="Each service has its own page on the website. The order here is the order in menus, and the first 12 fill “Our services” on the home and About pages."
       newLabel="Add service"
       emptyTitle="No services yet"
       columns={[

@@ -121,6 +121,25 @@ export class PublicService {
     return rows.map(map.toReview);
   }
 
+  /** Published blog posts, newest first. */
+  async posts() {
+    const rows = await this.prisma.blogPost.findMany({
+      where: published,
+      orderBy: [{ publishedAt: "desc" }, { createdAt: "desc" }],
+      include: { coverImage: true },
+    });
+    return rows.map(map.toBlogPostCard);
+  }
+
+  async post(slug: string) {
+    const p = await this.prisma.blogPost.findFirst({
+      where: { slug, ...published },
+      include: { coverImage: true },
+    });
+    if (!p) throw new NotFoundException("Blog post not found");
+    return map.toBlogPost(p);
+  }
+
   async globalFaqs() {
     return (
       await this.prisma.faq.findMany({ where: { ...published, serviceId: null }, orderBy: ordered })
@@ -128,16 +147,22 @@ export class PublicService {
   }
 
   async sitemap() {
-    const [services, settings] = await Promise.all([
+    const [services, posts, settings] = await Promise.all([
       this.prisma.service.findMany({
         where: published,
         select: { slug: true, updatedAt: true },
         orderBy: ordered,
       }),
+      this.prisma.blogPost.findMany({
+        where: published,
+        select: { slug: true, updatedAt: true },
+        orderBy: { publishedAt: "desc" },
+      }),
       this.prisma.siteSettings.findUnique({ where: { id: 1 }, select: { updatedAt: true } }),
     ]);
     return {
       services: services.map((s) => ({ slug: s.slug, updatedAt: s.updatedAt.toISOString() })),
+      posts: posts.map((p) => ({ slug: p.slug, updatedAt: p.updatedAt.toISOString() })),
       siteUpdatedAt: (settings?.updatedAt ?? new Date()).toISOString(),
     };
   }

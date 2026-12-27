@@ -1,3 +1,4 @@
+import { defaultVideoSettings } from "@taj/types";
 import type { Metadata } from "next";
 
 import { GalleryBento } from "@/components/site/GalleryBento";
@@ -5,7 +6,7 @@ import { VideoGallery } from "@/components/site/VideoGallery";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { SectionHeader } from "@/components/ui/SectionHeader";
-import { getGallery, getPage, getVideos } from "@/lib/api/public";
+import { getGallery, getPage, getSiteSettings, getVideos } from "@/lib/api/public";
 import { pageMetadata } from "@/lib/page-metadata";
 
 export function generateMetadata(): Promise<Metadata> {
@@ -13,8 +14,17 @@ export function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function GalleryPage() {
-  const [page, images, videos] = await Promise.all([getPage("gallery"), getGallery(), getVideos()]);
+  const [page, settings, images, allVideos] = await Promise.all([
+    getPage("gallery"),
+    getSiteSettings(),
+    getGallery(),
+    getVideos(),
+  ]);
   const t = page.text;
+  // A preview of the newest full videos (count set in Admin → Videos; 0 hides the block).
+  const videos = allVideos
+    .filter((v) => v.format === "FULL")
+    .slice(0, (settings.videos ?? defaultVideoSettings).galleryLimit);
 
   return (
     <>
@@ -34,6 +44,7 @@ export default async function GalleryPage() {
             size="sub"
             title={t.videosTitle}
             description={t.videosText}
+            action={{ label: t.videosLink, href: "/videos" }}
             className="mb-6"
           />
           <VideoGallery

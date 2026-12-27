@@ -2,7 +2,7 @@ import { ApiProperty, ApiPropertyOptional, PartialType } from "@nestjs/swagger";
 import { IsEnum, IsOptional, IsString, Matches } from "class-validator";
 
 import { Flag, OptionalId, OptionalText } from "../../common/dto/validators.js";
-import { GalleryCategory, GalleryType } from "../../generated/prisma/client.js";
+import { GalleryCategory, GalleryType, VideoFormat } from "../../generated/prisma/client.js";
 
 export class CreateGalleryItemDto {
   @ApiProperty({ enum: GalleryType }) @IsEnum(GalleryType) type!: GalleryType;
@@ -16,6 +16,12 @@ export class CreateGalleryItemDto {
   @IsString()
   @Matches(/^[A-Za-z0-9_-]{11}$/, { message: "youtubeId must be an 11-character YouTube video id" })
   youtubeId?: string | null;
+
+  /** VIDEO only: landscape video (FULL, the default) or vertical YouTube Short. */
+  @ApiPropertyOptional({ enum: VideoFormat, default: VideoFormat.FULL })
+  @IsOptional()
+  @IsEnum(VideoFormat)
+  videoFormat?: VideoFormat;
 
   @OptionalText(160) caption?: string | null;
   @OptionalId() serviceId?: string | null;

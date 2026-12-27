@@ -16,6 +16,8 @@ type Props<T extends { id: string }> = {
   title: string;
   description: ReactNode;
   newLabel: string;
+  /** Extra header buttons, before "Add". */
+  actions?: ReactNode;
   columns: Column<T>[];
   reorderable?: boolean;
   /** Extra content above the list (filters, notes, links). */
@@ -31,6 +33,7 @@ export function ListScreen<T extends { id: string }>({
   title,
   description,
   newLabel,
+  actions,
   columns,
   reorderable = true,
   toolbar,
@@ -49,10 +52,13 @@ export function ListScreen<T extends { id: string }>({
         title={title}
         description={description}
         actions={
-          <AdminLinkButton href={`/admin/${resource}/new`} variant="primary">
-            <Plus aria-hidden="true" className="size-4" />
-            {newLabel}
-          </AdminLinkButton>
+          <>
+            {actions}
+            <AdminLinkButton href={`/admin/${resource}/new`} variant="primary">
+              <Plus aria-hidden="true" className="size-4" />
+              {newLabel}
+            </AdminLinkButton>
+          </>
         }
       />
       {toolbar}

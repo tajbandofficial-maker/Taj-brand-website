@@ -2,7 +2,7 @@
 
 /* ── Design tokens (from /design) ─────────────────────────────────────── */
 @theme {
-  --breakpoint-nav: 53.75rem; /* 860px — design's mobile/desktop switch */
+  --breakpoint-nav: 60rem; /* 960px — mobile/desktop switch (design: 860px; raised so 9 menu items fit) */
   --breakpoint-gal: 43.75rem; /* 700px — gallery 2 → 4 columns */
 
   --color-cocoa-950: #140604; /* footer */

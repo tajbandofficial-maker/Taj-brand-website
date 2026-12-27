@@ -26,12 +26,13 @@ export class ReviewsService {
     return r;
   }
 
-  async create({ imageId, eventDate, ...data }: CreateReviewDto) {
+  async create({ imageId, eventDate, postedAt, ...data }: CreateReviewDto) {
     const last = await this.prisma.review.aggregate({ _max: { order: true } });
     const r = await this.prisma.review.create({
       data: {
         ...data,
         eventDate: toDate(eventDate),
+        postedAt: toDate(postedAt),
         order: (last._max.order ?? -1) + 1,
         image: linkOne(imageId, "create"),
       },
@@ -41,10 +42,15 @@ export class ReviewsService {
     return r;
   }
 
-  async update(id: string, { imageId, eventDate, ...data }: UpdateReviewDto) {
+  async update(id: string, { imageId, eventDate, postedAt, ...data }: UpdateReviewDto) {
     const r = await this.prisma.review.update({
       where: { id },
-      data: { ...data, eventDate: toDate(eventDate), image: linkOne(imageId, "update") },
+      data: {
+        ...data,
+        eventDate: toDate(eventDate),
+        postedAt: toDate(postedAt),
+        image: linkOne(imageId, "update"),
+      },
       include,
     });
     this.cache.invalidate({ entity: "review" });

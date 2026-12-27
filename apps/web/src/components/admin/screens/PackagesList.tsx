@@ -35,6 +35,7 @@ export function PackagesList() {
             <div className="flex items-center gap-2">
               <span className="font-semibold">{p.name}</span>
               {p.highlighted && <Badge tone="gold">Most booked</Badge>}
+              {p.showOnHome && <Badge>Home page</Badge>}
             </div>
           ),
         },
